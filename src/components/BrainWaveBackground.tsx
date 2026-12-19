@@ -59,7 +59,7 @@ const BrainWaveBackground = () => {
 
     const animate = () => {
       // Clear with fade effect
-      ctx.fillStyle = 'rgba(10, 10, 10, 0.15)';
+      ctx.fillStyle = 'rgba(243, 244, 246, 0.25)';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
       const mouseX = mouseRef.current.x;
@@ -119,7 +119,7 @@ const BrainWaveBackground = () => {
             ctx.beginPath();
             ctx.moveTo(particle.x, particle.y);
             ctx.lineTo(other.x, other.y);
-            ctx.strokeStyle = '#FFE225';
+            ctx.strokeStyle = '#C7A100';
             ctx.globalAlpha = opacity;
             ctx.lineWidth = 0.5;
             ctx.stroke();
@@ -152,7 +152,7 @@ const BrainWaveBackground = () => {
     <canvas
       ref={canvasRef}
       className="fixed inset-0 pointer-events-none z-0"
-      style={{ background: 'linear-gradient(180deg, #0a0a0a 0%, #0d0d0d 50%, #0a0a0a 100%)' }}
+      style={{ background: 'linear-gradient(180deg, #F3F4F6 0%, #EDEFF3 50%, #F3F4F6 100%)' }}
     />
   );
 };

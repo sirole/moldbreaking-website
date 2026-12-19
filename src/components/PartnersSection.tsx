@@ -50,7 +50,7 @@ const PartnersSection = () => {
         transition={{ duration: 0.6 }}
         className="text-center mb-12"
       >
-        <h2 className="text-3xl font-bold text-white mb-2">
+        <h2 className="text-3xl font-bold text-ink mb-2">
           Brands <span className="text-zinc-500 text-lg">伴走ブランド(一部)</span>
         </h2>
       </motion.div>
@@ -87,7 +87,7 @@ const PartnersSection = () => {
         transition={{ duration: 0.6 }}
         className="text-center mb-12"
       >
-        <h2 className="text-3xl font-bold text-white mb-2">
+        <h2 className="text-3xl font-bold text-ink mb-2">
           Media <span className="text-zinc-500 text-lg">メディア(一部)</span>
         </h2>
       </motion.div>

@@ -68,13 +68,32 @@ const Brands = () => {
             >
               BRANDS
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               点ではなく、<span className="text-gradient">導線</span>で<br />成長させる。
             </h1>
-            <p className="text-xl text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-xl text-zinc-600 max-w-2xl mx-auto leading-relaxed">
               ブランドが伸びる瞬間には、理由がある。<br />
               私たちはその理由を、<span className="text-brand-yellow">構造</span>にする。
             </p>
+
+            {/* Track Record */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="grid grid-cols-3 gap-4 max-w-2xl mx-auto mt-12"
+            >
+              {[
+                { value: '2.3億円超', label: '2026年10月 月間GMV' },
+                { value: '5,500万円', label: 'SPRX 5時間のライブGMV' },
+                { value: '100+', label: 'ブランドとのタイアップ' },
+              ].map((s) => (
+                <div key={s.label} className="card-glass rounded-2xl p-5">
+                  <p className="text-2xl sm:text-3xl font-extrabold text-brand-yellow">{s.value}</p>
+                  <p className="text-zinc-500 text-xs mt-2 leading-snug">{s.label}</p>
+                </div>
+              ))}
+            </motion.div>
           </motion.div>
         </div>
 
@@ -84,7 +103,7 @@ const Brands = () => {
       </section>
 
       {/* Philosophy Sections */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-32">
             {philosophies.map((item, index) => (
@@ -104,17 +123,17 @@ const Brands = () => {
                       <item.icon className="w-6 h-6 text-brand-yellow" />
                     </div>
                   </div>
-                  <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+                  <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-6">
                     {item.title}
                   </h2>
-                  <p className="text-lg text-zinc-400 leading-relaxed whitespace-pre-line">
+                  <p className="text-lg text-zinc-600 leading-relaxed whitespace-pre-line">
                     {item.content}
                   </p>
                 </div>
 
                 {/* Visual */}
                 <div className={index % 2 === 1 ? 'lg:order-1' : ''}>
-                  <div className="aspect-square rounded-3xl bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 flex items-center justify-center relative overflow-hidden">
+                  <div className="aspect-square rounded-3xl bg-gradient-to-br from-white/5 to-white/[0.02] border border-black/10 flex items-center justify-center relative overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-br from-brand-yellow/5 to-transparent" />
                     <item.icon className="w-24 h-24 text-brand-yellow/20 relative z-10" />
                     {/* Decorative elements */}
@@ -129,7 +148,7 @@ const Brands = () => {
       </section>
 
       {/* ライブ・EC・リテール 闭环图 */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -138,10 +157,10 @@ const Brands = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               ライブ <span className="text-brand-yellow">×</span> EC <span className="text-brand-yellow">×</span> リテール
             </h2>
-            <p className="text-zinc-400">一つの流れとして設計する</p>
+            <p className="text-zinc-600">一つの流れとして設計する</p>
           </motion.div>
 
           {/* 闭环图 */}
@@ -155,7 +174,7 @@ const Brands = () => {
             {/* 中心 */}
             <div className="relative aspect-square">
               {/* 外圈 */}
-              <div className="absolute inset-0 rounded-full border-2 border-dashed border-white/10" />
+              <div className="absolute inset-0 rounded-full border-2 border-dashed border-black/10" />
               
               {/* 三个主要节点 */}
               <motion.div
@@ -201,7 +220,7 @@ const Brands = () => {
               {/* 中心文字 */}
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <div className="text-center">
-                  <p className="text-white font-bold text-lg">統合</p>
+                  <p className="text-ink font-bold text-lg">統合</p>
                   <p className="text-zinc-500 text-xs">インテグレーション</p>
                 </div>
               </div>
@@ -225,7 +244,7 @@ const Brands = () => {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: index * 0.05 }}
-                  className="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-zinc-300 text-sm hover:border-brand-yellow/30 hover:text-brand-yellow transition-all"
+                  className="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-zinc-700 text-sm hover:border-brand-yellow/30 hover:text-brand-yellow transition-all"
                 >
                   {channel.name}
                   <span className="text-zinc-500 text-xs ml-2">{channel.type}</span>
@@ -237,7 +256,7 @@ const Brands = () => {
       </section>
 
       {/* Foundation Section */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -246,7 +265,7 @@ const Brands = () => {
             transition={{ duration: 0.6 }}
           >
             <div className="w-16 h-px bg-brand-yellow/30 mx-auto mb-8" />
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-8">
               それが、私たちの<span className="text-gradient">基盤</span>。
             </h2>
             <div className="grid sm:grid-cols-3 gap-8 mt-12">
@@ -265,7 +284,7 @@ const Brands = () => {
                 >
                   <div className="absolute inset-0 bg-gradient-to-br from-brand-yellow/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                   <h3 className="text-2xl font-bold text-brand-yellow mb-2 relative z-10">{item.title}</h3>
-                  <p className="text-zinc-400 text-sm relative z-10">{item.desc}</p>
+                  <p className="text-zinc-600 text-sm relative z-10">{item.desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -274,7 +293,7 @@ const Brands = () => {
       </section>
 
       {/* CTA */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -282,7 +301,7 @@ const Brands = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl font-bold text-white mb-6">
+            <h2 className="text-3xl font-bold text-ink mb-6">
               ブランドの<span className="text-gradient">成長</span>を、一緒に。
             </h2>
             <a

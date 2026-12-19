@@ -54,11 +54,11 @@ const Creators = () => {
             >
               CREATORS
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-ink mb-6 leading-tight">
               期待される<br />
               <span className="text-gradient">配信者</span>になる。
             </h1>
-            <p className="text-xl text-zinc-400 max-w-xl mx-auto mb-8">
+            <p className="text-xl text-zinc-600 max-w-xl mx-auto mb-8">
               ライブは、ただの販売ではない。<br />
               <span className="text-brand-yellow font-semibold">WOW</span> を生み出せる。
             </p>
@@ -82,7 +82,7 @@ const Creators = () => {
       </section>
 
       {/* WOW Philosophy */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -90,10 +90,10 @@ const Creators = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-8">
               ライブは、ただの販売ではない。
             </h2>
-            <p className="text-lg text-zinc-400 leading-relaxed mb-8">
+            <p className="text-lg text-zinc-600 leading-relaxed mb-8">
               素晴らしいライブは、<br />
               <span className="text-brand-yellow font-semibold">WOW</span> を生み出す。
             </p>
@@ -116,7 +116,7 @@ const Creators = () => {
       </section>
 
       {/* muniLIVE Section with Background Logo */}
-      <section className="section-padding border-t border-white/5 relative overflow-hidden">
+      <section className="section-padding border-t border-black/5 relative overflow-hidden">
         {/* Background Logo */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
           <img 
@@ -146,10 +146,10 @@ const Creators = () => {
                 className="h-8 w-auto"
               />
             </motion.div>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-4">
               構造で、<span className="text-gradient">再現する</span>成長。
             </h2>
-            <p className="text-zinc-400 max-w-2xl mx-auto">
+            <p className="text-zinc-600 max-w-2xl mx-auto">
               感覚ではなく、データと実践から導き出された<br />
               再現性のある成長プログラム。
             </p>
@@ -164,16 +164,16 @@ const Creators = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="relative p-8 rounded-3xl bg-white/5 border border-white/10 overflow-hidden group hover:border-brand-yellow/30 transition-all"
+                className="relative p-8 rounded-3xl bg-black/5 border border-black/10 overflow-hidden group hover:border-brand-yellow/30 transition-all"
               >
                 {/* Large background number */}
-                <span className="absolute -top-4 -right-4 text-8xl font-bold text-white/5 select-none">
+                <span className="absolute -top-4 -right-4 text-8xl font-bold text-ink/5 select-none">
                   {step.num}
                 </span>
                 <div className="relative z-10">
                   <span className="text-brand-yellow text-sm font-medium">{step.num}</span>
-                  <h3 className="text-xl font-bold text-white mt-2 mb-3">{step.title}</h3>
-                  <p className="text-zinc-400 text-sm">{step.desc}</p>
+                  <h3 className="text-xl font-bold text-ink mt-2 mb-3">{step.title}</h3>
+                  <p className="text-zinc-600 text-sm">{step.desc}</p>
                 </div>
               </motion.div>
             ))}
@@ -182,7 +182,7 @@ const Creators = () => {
       </section>
 
       {/* Joshino Asami */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Image */}
@@ -211,8 +211,8 @@ const Creators = () => {
               transition={{ duration: 0.6 }}
             >
               <span className="text-brand-yellow text-sm mb-4 block">Founder</span>
-              <h2 className="text-4xl font-bold text-white mb-2">Joshino Asami</h2>
-              <p className="text-xl text-zinc-400 mb-6">
+              <h2 className="text-4xl font-bold text-ink mb-2">Joshino Asami</h2>
+              <p className="text-xl text-zinc-600 mb-6">
                 構造で、運ではない。
               </p>
               <p className="text-zinc-500 leading-relaxed">
@@ -227,7 +227,7 @@ const Creators = () => {
       </section>
 
       {/* Real Story - Numbers with Icons */}
-      <section className="section-padding border-t border-white/5 bg-gradient-to-b from-dark to-dark-light/30">
+      <section className="section-padding border-t border-black/5 bg-gradient-to-b from-dark to-dark-light/30">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -257,11 +257,11 @@ const Creators = () => {
               >
                 1500万
               </motion.span>
-              <p className="text-zinc-400 mt-4">単場成約突破</p>
+              <p className="text-zinc-600 mt-4">単場成約突破</p>
             </div>
 
             {/* Divider */}
-            <div className="w-24 h-px bg-white/10 mx-auto my-12" />
+            <div className="w-24 h-px bg-black/10 mx-auto my-12" />
 
             {/* 1亿日元 with icon */}
             <motion.div
@@ -275,7 +275,7 @@ const Creators = () => {
                   <Sparkles className="w-6 h-6 text-brand-gold" />
                 </div>
               </div>
-              <p className="text-xl text-zinc-300 leading-relaxed max-w-2xl mx-auto">
+              <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl mx-auto">
                 単場 <span className="text-3xl font-bold text-brand-yellow">1 億円</span>、<br />
                 も夢ではない。
               </p>
@@ -285,7 +285,7 @@ const Creators = () => {
       </section>
 
       {/* Daily Schedule */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -294,7 +294,7 @@ const Creators = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               muniLIVEでの一日
             </h2>
           </motion.div>
@@ -302,7 +302,7 @@ const Creators = () => {
           {/* Timeline */}
           <div className="relative">
             {/* Horizontal line for desktop */}
-            <div className="hidden lg:block absolute top-8 left-0 right-0 h-px bg-white/10" />
+            <div className="hidden lg:block absolute top-8 left-0 right-0 h-px bg-black/10" />
             
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
               {dailySchedule.map((item, index) => (
@@ -320,7 +320,7 @@ const Creators = () => {
                     <div className="hidden lg:block absolute -bottom-8 w-2 h-2 rounded-full bg-brand-yellow" />
                   </div>
                   <p className="text-brand-yellow text-sm font-medium">{item.time}</p>
-                  <h4 className="text-white font-semibold mt-1">{item.title}</h4>
+                  <h4 className="text-ink font-semibold mt-1">{item.title}</h4>
                   <p className="text-zinc-500 text-xs mt-1">{item.desc}</p>
                 </motion.div>
               ))}
@@ -330,7 +330,7 @@ const Creators = () => {
       </section>
 
       {/* Closed Loop */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -340,12 +340,12 @@ const Creators = () => {
           >
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               {['選品', '準備', '表現', '成約', '振り返り'].map((word, index) => (
-                <span key={index} className="px-4 py-2 rounded-full bg-white/5 text-zinc-300">
+                <span key={index} className="px-4 py-2 rounded-full bg-black/5 text-zinc-700">
                   {word}
                 </span>
               ))}
             </div>
-            <p className="text-2xl text-white font-light">
+            <p className="text-2xl text-ink font-light">
               点だけでは、<span className="text-brand-yellow">不十分</span>。<br />
               <span className="text-gradient font-bold">導線</span>が重要だ。
             </p>
@@ -354,7 +354,7 @@ const Creators = () => {
       </section>
 
       {/* Final CTA */}
-      <section className="section-padding border-t border-white/5 bg-gradient-to-b from-dark-light/30 to-dark">
+      <section className="section-padding border-t border-black/5 bg-gradient-to-b from-dark-light/30 to-dark">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -362,7 +362,7 @@ const Creators = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-8">
               あなたの<span className="text-gradient">最初のWOW</span>を、<br />
               生み出す準備はできたか？
             </h2>

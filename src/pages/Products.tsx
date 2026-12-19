@@ -110,13 +110,13 @@ const Products = () => {
               <Sparkles className="w-4 h-4 text-brand-yellow" />
               <span className="text-brand-yellow text-sm font-medium">AI Live Platform</span>
             </motion.div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               <span className="text-gradient">muni LIVE.ai</span>
             </h1>
-            <p className="text-xl text-zinc-300 mb-4">
+            <p className="text-xl text-zinc-700 mb-4">
               ライブコマースの"取引インフラ"を、AIで再定義する。
             </p>
-            <p className="text-zinc-400 leading-relaxed">
+            <p className="text-zinc-600 leading-relaxed">
               勝ち筋をデータ化し、成約までの距離を極限まで短縮します。
             </p>
           </motion.div>
@@ -128,7 +128,7 @@ const Products = () => {
       </section>
 
       {/* Overview */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -138,13 +138,13 @@ const Products = () => {
             className="grid lg:grid-cols-2 gap-12 items-center"
           >
             <div>
-              <h2 className="text-3xl font-bold text-white mb-6">
+              <h2 className="text-3xl font-bold text-ink mb-6">
                 Product Overview
               </h2>
-              <p className="text-zinc-400 leading-relaxed mb-6">
+              <p className="text-zinc-600 leading-relaxed mb-6">
                 muni LIVE.aiは、ユーザーの目的に合わせて複数の専門AIが協働する<span className="text-brand-yellow font-medium">マルチエージェント基盤</span>です。
               </p>
-              <p className="text-zinc-400 leading-relaxed mb-8">
+              <p className="text-zinc-600 leading-relaxed mb-8">
                 Orchestratorが全体を指揮し、各エージェントが専門領域を担当。全リンクを一貫した意思決定で回します。
               </p>
               
@@ -153,22 +153,22 @@ const Products = () => {
                   <div className="w-10 h-10 rounded-xl bg-brand-yellow/10 flex items-center justify-center">
                     <Check className="w-5 h-5 text-brand-yellow" />
                   </div>
-                  <span className="text-zinc-300">Orchestrator（中央制御）</span>
+                  <span className="text-zinc-700">Orchestrator（中央制御）</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-xl bg-brand-yellow/10 flex items-center justify-center">
                     <span className="text-brand-yellow font-bold">6</span>
                   </div>
-                  <span className="text-zinc-300">Agents：Product / Content / Data / Supply / CRM / Match</span>
+                  <span className="text-zinc-700">Agents：Product / Content / Data / Supply / CRM / Match</span>
                 </div>
               </div>
             </div>
             
             <div className="relative">
-              <div className="aspect-video rounded-3xl bg-dark-light border border-white/5 p-8 flex items-center justify-center">
+              <div className="aspect-video rounded-3xl bg-dark-light border border-black/5 p-8 flex items-center justify-center">
                 <div className="text-center">
                   <div className="w-24 h-24 rounded-full bg-gradient-brand mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-dark font-bold text-2xl">M</span>
+                    <span className="text-ink font-bold text-2xl">M</span>
                   </div>
                   <p className="text-zinc-500">muni LIVE.ai Architecture</p>
                 </div>
@@ -180,7 +180,7 @@ const Products = () => {
       </section>
 
       {/* Agents Grid */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -189,10 +189,10 @@ const Products = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               6つの<span className="text-gradient">AIエージェント</span>
             </h2>
-            <p className="text-zinc-400 max-w-2xl mx-auto">
+            <p className="text-zinc-600 max-w-2xl mx-auto">
               各エージェントが専門領域を担当し、ライブコマースの全リンクをカバーします。
             </p>
           </motion.div>
@@ -213,11 +213,11 @@ const Products = () => {
                   
                   {/* Icon */}
                   <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${agent.color} flex items-center justify-center mb-4`}>
-                    <agent.icon className="w-6 h-6 text-dark" />
+                    <agent.icon className="w-6 h-6 text-ink" />
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-lg font-bold text-white mb-1 group-hover:text-brand-yellow transition-colors">
+                  <h3 className="text-lg font-bold text-ink mb-1 group-hover:text-brand-yellow transition-colors">
                     {agent.title}
                   </h3>
                   <p className="text-brand-yellow text-sm font-medium mb-3">
@@ -225,7 +225,7 @@ const Products = () => {
                   </p>
 
                   {/* Description */}
-                  <p className="text-zinc-400 text-sm leading-relaxed mb-4">
+                  <p className="text-zinc-600 text-sm leading-relaxed mb-4">
                     {agent.description}
                   </p>
 
@@ -234,7 +234,7 @@ const Products = () => {
                     {agent.features.map((feature) => (
                       <span
                         key={feature}
-                        className="px-2 py-1 rounded-full bg-white/5 text-zinc-500 text-xs border border-white/5"
+                        className="px-2 py-1 rounded-full bg-black/5 text-zinc-500 text-xs border border-black/5"
                       >
                         {feature}
                       </span>
@@ -248,7 +248,7 @@ const Products = () => {
       </section>
 
       {/* Pricing / Implementation */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -257,10 +257,10 @@ const Products = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               サービス<span className="text-gradient">導入</span>
             </h2>
-            <p className="text-zinc-400 max-w-2xl mx-auto">
+            <p className="text-zinc-600 max-w-2xl mx-auto">
               成果へ最短で到達する導入設計。SaaSからManagedまで、目的と体制に合わせて選べます。
             </p>
           </motion.div>
@@ -296,13 +296,13 @@ const Products = () => {
                     : 'card-glass'
                 }`}
               >
-                <h3 className="text-xl font-bold text-white mb-2">{plan.title}</h3>
-                <p className="text-zinc-400 text-sm mb-6">{plan.description}</p>
+                <h3 className="text-xl font-bold text-ink mb-2">{plan.title}</h3>
+                <p className="text-zinc-600 text-sm mb-6">{plan.description}</p>
                 <ul className="space-y-3">
                   {plan.features.map((feature) => (
                     <li key={feature} className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-brand-yellow" />
-                      <span className="text-zinc-300 text-sm">{feature}</span>
+                      <span className="text-zinc-700 text-sm">{feature}</span>
                     </li>
                   ))}
                 </ul>

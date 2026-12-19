@@ -17,10 +17,10 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
+    { name: 'BUSINESS', href: '/business' },
     { name: 'BRANDS', href: '/brands' },
     { name: 'CREATORS', href: '/creators' },
-    { name: 'GROWTH via AI', href: '/ai' },
-    { name: 'VISION 2035', href: '/vision2035' },
+    { name: 'VISION 2030', href: '/vision2030' },
     { name: 'NEWS', href: '/news' },
     { name: 'ABOUT', href: '/about' },
     { name: 'CAREER', href: '/careers' },
@@ -35,7 +35,7 @@ const Navbar = () => {
       transition={{ duration: 0.8, ease: 'easeOut' }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'bg-dark/80 backdrop-blur-xl border-b border-white/5'
+          ? 'bg-dark/80 backdrop-blur-xl border-b border-black/5'
           : 'bg-transparent'
       }`}
     >
@@ -68,7 +68,7 @@ const Navbar = () => {
                 className={`relative px-4 py-2 text-sm font-medium transition-all rounded-full ${
                   isActive(link.href)
                     ? 'text-brand-yellow'
-                    : 'text-zinc-400 hover:text-white'
+                    : 'text-zinc-600 hover:text-ink'
                 }`}
               >
                 {isActive(link.href) && (
@@ -91,14 +91,14 @@ const Navbar = () => {
             >
               <span className="absolute inset-0 bg-gradient-to-r from-brand-yellow to-brand-gold transition-transform group-hover:scale-105" />
               <span className="absolute inset-0 bg-gradient-to-r from-brand-gold to-brand-amber opacity-0 group-hover:opacity-100 transition-opacity" />
-              <span className="relative text-dark font-semibold text-sm">お問い合せ</span>
+              <span className="relative text-ink font-semibold text-sm">お問い合せ</span>
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <motion.button
             whileTap={{ scale: 0.95 }}
-            className="lg:hidden p-2 rounded-xl bg-white/5 hover:bg-white/10 transition-colors"
+            className="lg:hidden p-2 rounded-xl bg-black/5 hover:bg-black/10 transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             <AnimatePresence mode="wait">
@@ -110,7 +110,7 @@ const Navbar = () => {
                   exit={{ rotate: 90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <X className="w-6 h-6 text-white" />
+                  <X className="w-6 h-6 text-ink" />
                 </motion.div>
               ) : (
                 <motion.div
@@ -120,7 +120,7 @@ const Navbar = () => {
                   exit={{ rotate: -90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Menu className="w-6 h-6 text-white" />
+                  <Menu className="w-6 h-6 text-ink" />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -135,7 +135,7 @@ const Navbar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-dark/95 backdrop-blur-xl border-t border-white/5 overflow-hidden"
+            className="lg:hidden bg-dark/95 backdrop-blur-xl border-t border-black/5 overflow-hidden"
           >
             <div className="px-4 py-6 space-y-2">
               {navLinks.map((link, index) => (
@@ -151,7 +151,7 @@ const Navbar = () => {
                     className={`block px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
                       isActive(link.href)
                         ? 'bg-brand-yellow/10 text-brand-yellow border border-brand-yellow/20'
-                        : 'text-zinc-400 hover:bg-white/5 hover:text-white'
+                        : 'text-zinc-600 hover:bg-black/5 hover:text-ink'
                     }`}
                   >
                     {link.name}
@@ -167,7 +167,7 @@ const Navbar = () => {
                 <Link
                   to="/contact"
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block w-full text-center py-3 rounded-xl bg-gradient-to-r from-brand-yellow to-brand-gold text-dark font-semibold"
+                  className="block w-full text-center py-3 rounded-xl bg-gradient-to-r from-brand-yellow to-brand-gold text-ink font-semibold"
                 >
                   お問い合せ
                 </Link>

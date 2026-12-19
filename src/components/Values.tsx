@@ -95,10 +95,10 @@ const Values = () => {
           >
             Philosophy
           </motion.span>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-4">
             Our <span className="text-gradient">Values</span>
           </h2>
-          <p className="text-zinc-400 text-lg max-w-2xl mx-auto">
+          <p className="text-zinc-600 text-lg max-w-2xl mx-auto">
             私たちの行動指針。これらの価値観が、すべての意思決定の基盤となります。
           </p>
         </motion.div>
@@ -117,7 +117,7 @@ const Values = () => {
               }}
             >
               <Card3D className="group h-full">
-                <div className="h-full p-8 rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-brand-yellow/30 transition-all duration-500 relative overflow-hidden">
+                <div className="h-full p-8 rounded-3xl bg-black/5 backdrop-blur-xl border border-black/10 hover:border-brand-yellow/30 transition-all duration-500 relative overflow-hidden">
                   {/* Glow Effect */}
                   <div 
                     className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
@@ -132,16 +132,16 @@ const Values = () => {
                     whileHover={{ scale: 1.1, rotate: 5 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <value.icon className="w-8 h-8 text-white" />
+                    <value.icon className="w-8 h-8 text-ink" />
                   </motion.div>
 
                   {/* Content */}
                   <div className="relative z-10">
-                    <h3 className="text-xl font-bold text-white mb-1 group-hover:text-brand-yellow transition-colors">
+                    <h3 className="text-xl font-bold text-ink mb-1 group-hover:text-brand-yellow transition-colors">
                       {value.title}
                     </h3>
                     <p className="text-sm text-zinc-500 mb-4">{value.titleJa}</p>
-                    <p className="text-zinc-400 text-sm leading-relaxed">
+                    <p className="text-zinc-600 text-sm leading-relaxed">
                       {value.description}
                     </p>
                   </div>

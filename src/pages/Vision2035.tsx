@@ -51,7 +51,7 @@ const Vision2035 = () => {
                 transition={{ delay: 0.2 }}
                 className="text-6xl sm:text-7xl lg:text-8xl font-bold tracking-tight"
               >
-                <span className="text-white">MoldBreaking</span>
+                <span className="text-ink">MoldBreaking</span>
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0 }}
@@ -67,7 +67,7 @@ const Vision2035 = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.6 }}
-              className="text-xl text-zinc-400 mb-4"
+              className="text-xl text-zinc-600 mb-4"
             >
               Break the Mold. Build the Future of Growth.
             </motion.p>
@@ -90,7 +90,7 @@ const Vision2035 = () => {
       </section>
 
       {/* 100B Goal */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -108,11 +108,11 @@ const Vision2035 = () => {
               2035 Vision
             </motion.span>
 
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               100億ドル企業への道
             </h2>
 
-            <p className="text-zinc-400 mb-12">
+            <p className="text-zinc-600 mb-12">
               2035年、MoldBreakingは時価総額100億ドル企業となり、<br />
               ブランド・クリエイター・AIが融合した次世代のグロースプラットフォーム企業を目指す。
             </p>
@@ -128,7 +128,7 @@ const Vision2035 = () => {
               <span className="text-8xl sm:text-9xl lg:text-[12rem] font-bold text-gradient leading-none">
                 100億
               </span>
-              <p className="text-zinc-400 text-lg mt-2">ドル</p>
+              <p className="text-zinc-600 text-lg mt-2">ドル</p>
               <p className="text-brand-yellow text-sm mt-1">2035年目標</p>
             </motion.div>
           </motion.div>
@@ -136,7 +136,7 @@ const Vision2035 = () => {
       </section>
 
       {/* Growth via AI */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -145,10 +145,10 @@ const Vision2035 = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               Growth via AI
             </h2>
-            <p className="text-zinc-400">
+            <p className="text-zinc-600">
               AIとコンテンツを融合させ、ブランドの成長を最短距離で実現する。
             </p>
           </motion.div>
@@ -169,7 +169,7 @@ const Vision2035 = () => {
                 className="text-center p-6 rounded-2xl card-glass"
               >
                 <item.icon className="w-8 h-8 text-brand-yellow mx-auto mb-4" />
-                <p className="text-white font-semibold">{item.label}</p>
+                <p className="text-ink font-semibold">{item.label}</p>
                 <p className="text-zinc-500 text-sm">{item.desc}</p>
               </motion.div>
             ))}
@@ -178,7 +178,7 @@ const Vision2035 = () => {
       </section>
 
       {/* Our Values */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -195,7 +195,7 @@ const Vision2035 = () => {
             >
               Our Values
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               Break the Mold. Build the Future.
             </h2>
           </motion.div>
@@ -211,7 +211,7 @@ const Vision2035 = () => {
                 className="p-6 rounded-2xl card-glass"
               >
                 <h3 className="text-xl font-bold text-brand-yellow mb-2">{value.title}</h3>
-                <p className="text-zinc-400">{value.desc}</p>
+                <p className="text-zinc-600">{value.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -219,7 +219,7 @@ const Vision2035 = () => {
       </section>
 
       {/* Capital Goal Roadmap */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -228,10 +228,10 @@ const Vision2035 = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               Capital Goal
             </h2>
-            <p className="text-zinc-400">
+            <p className="text-zinc-600">
               2035年 100億ドル企業への成長軌道
             </p>
           </motion.div>
@@ -257,7 +257,7 @@ const Vision2035 = () => {
                   <div className={`p-5 rounded-2xl ${item.highlight ? 'bg-gradient-to-r from-brand-yellow/10 to-brand-gold/10 border border-brand-yellow/30' : 'card-glass'}`}>
                     <div className="flex flex-wrap items-center gap-3 mb-2">
                       <span className={`font-bold ${item.highlight ? 'text-brand-yellow text-xl' : 'text-brand-yellow'}`}>{item.year}</span>
-                      <span className="text-white font-semibold">{item.title}</span>
+                      <span className="text-ink font-semibold">{item.title}</span>
                     </div>
                     <p className="text-zinc-500 text-sm">{item.desc}</p>
                   </div>
@@ -269,7 +269,7 @@ const Vision2035 = () => {
       </section>
 
       {/* 2026 Target */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -286,7 +286,7 @@ const Vision2035 = () => {
             >
               2026年度目標
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               年間売上目標
             </h2>
             <motion.div
@@ -296,7 +296,7 @@ const Vision2035 = () => {
               transition={{ duration: 0.8 }}
             >
               <span className="text-7xl sm:text-8xl font-bold text-gradient">30</span>
-              <span className="text-2xl text-zinc-400 ml-2">億円</span>
+              <span className="text-2xl text-zinc-600 ml-2">億円</span>
             </motion.div>
           </motion.div>
 
@@ -310,7 +310,7 @@ const Vision2035 = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="text-center p-6 rounded-2xl card-glass"
               >
-                <p className="text-zinc-400 text-sm mb-2">{item.label}</p>
+                <p className="text-zinc-600 text-sm mb-2">{item.label}</p>
                 <p className="text-4xl font-bold text-brand-yellow">{item.value}</p>
                 <p className="text-zinc-500 text-sm">{item.unit}</p>
               </motion.div>
@@ -320,7 +320,7 @@ const Vision2035 = () => {
       </section>
 
       {/* Organization & Ecosystem */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -329,10 +329,10 @@ const Vision2035 = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               組織とエコシステム
             </h2>
-            <p className="text-zinc-400">
+            <p className="text-zinc-600">
               成長を支える人材とパートナーネットワーク
             </p>
           </motion.div>
@@ -353,7 +353,7 @@ const Vision2035 = () => {
                 className="text-center p-5 rounded-2xl card-glass"
               >
                 <p className="text-3xl font-bold text-brand-yellow mb-1">{item.value}</p>
-                <p className="text-zinc-400 text-sm">{item.label}</p>
+                <p className="text-zinc-600 text-sm">{item.label}</p>
               </motion.div>
             ))}
           </div>
@@ -361,7 +361,7 @@ const Vision2035 = () => {
       </section>
 
       {/* Business Structure */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -370,10 +370,10 @@ const Vision2035 = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               事業構造
             </h2>
-            <p className="text-zinc-400 mb-8">
+            <p className="text-zinc-600 mb-8">
               三つの事業が連携し、AIを中心に成長する企業へ。
             </p>
           </motion.div>
@@ -393,7 +393,7 @@ const Vision2035 = () => {
                 className="p-6 rounded-2xl card-glass text-center"
               >
                 <h3 className="text-lg font-bold text-brand-yellow mb-2">{item.title}</h3>
-                <p className="text-zinc-400 text-sm">{item.desc}</p>
+                <p className="text-zinc-600 text-sm">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -401,7 +401,7 @@ const Vision2035 = () => {
       </section>
 
       {/* CTA */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -409,7 +409,7 @@ const Vision2035 = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl font-bold text-white mb-6">
+            <h2 className="text-3xl font-bold text-ink mb-6">
               Break the Mold. Build the Future.
             </h2>
             <a

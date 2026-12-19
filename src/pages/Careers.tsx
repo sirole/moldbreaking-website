@@ -287,15 +287,15 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: 50, scale: 0.95 }}
         transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-        className="relative w-full max-w-3xl bg-[#111111] border border-white/10 rounded-3xl overflow-hidden my-auto"
+        className="relative w-full max-w-3xl bg-white border border-black/10 rounded-3xl overflow-hidden my-auto shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
+          className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/10 flex items-center justify-center hover:bg-black/20 transition-colors"
         >
-          <X className="w-5 h-5 text-white" />
+          <X className="w-5 h-5 text-ink" />
         </button>
 
         <div className="p-6 sm:p-8 lg:p-10 max-h-[80vh] overflow-y-auto custom-scrollbar">
@@ -304,24 +304,24 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
             <span className="inline-block px-3 py-1 rounded-full bg-brand-yellow/10 text-brand-yellow text-xs mb-4">
               {job.subtitle}
             </span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-3">{job.title}</h2>
-            <p className="text-lg text-zinc-400">{job.tagline}</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-3">{job.title}</h2>
+            <p className="text-lg text-zinc-600">{job.tagline}</p>
           </div>
 
           {/* Overview */}
-          <div className="mb-8 p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+          <div className="mb-8 p-5 rounded-2xl bg-white/[0.03] border border-black/5">
             <h3 className="text-sm font-semibold text-brand-yellow mb-3">ポジション概要</h3>
-            <p className="text-zinc-400 text-sm leading-relaxed whitespace-pre-line">{job.overview}</p>
+            <p className="text-zinc-600 text-sm leading-relaxed whitespace-pre-line">{job.overview}</p>
           </div>
 
           {/* Responsibilities */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-white mb-4">具体的な業務内容</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">具体的な業務内容</h3>
             <ul className="space-y-2">
               {job.responsibilities.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-yellow mt-2 shrink-0" />
-                  <span className="text-zinc-400 text-sm">{item}</span>
+                  <span className="text-zinc-600 text-sm">{item}</span>
                 </li>
               ))}
             </ul>
@@ -330,15 +330,15 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
           {/* Appeal */}
           <div className="mb-8 p-5 rounded-2xl bg-brand-yellow/5 border border-brand-yellow/20">
             <h3 className="text-sm font-semibold text-brand-yellow mb-3">このポジションの魅力</h3>
-            <p className="text-zinc-300 text-sm leading-relaxed">{job.appeal}</p>
+            <p className="text-zinc-700 text-sm leading-relaxed">{job.appeal}</p>
           </div>
 
           {/* Ideal Person */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-white mb-4">求める人物像</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">求める人物像</h3>
             <div className="flex flex-wrap gap-2">
               {job.idealPerson.map((item, i) => (
-                <span key={i} className="px-3 py-2 rounded-xl bg-white/5 text-zinc-300 text-sm border border-white/10">
+                <span key={i} className="px-3 py-2 rounded-xl bg-black/5 text-zinc-700 text-sm border border-black/10">
                   {item}
                 </span>
               ))}
@@ -347,12 +347,12 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Required Skills */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-white mb-4">必須スキル・経験</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">必須スキル・経験</h3>
             <ul className="space-y-2">
               {job.requiredSkills.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-red-400 mt-2 shrink-0" />
-                  <span className="text-zinc-400 text-sm">{item}</span>
+                  <span className="text-zinc-600 text-sm">{item}</span>
                 </li>
               ))}
             </ul>
@@ -360,12 +360,12 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Welcome Skills */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-white mb-4">歓迎スキル・経験</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">歓迎スキル・経験</h3>
             <ul className="space-y-2">
               {job.welcomeSkills.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-yellow/50 mt-2 shrink-0" />
-                  <span className="text-zinc-400 text-sm">{item}</span>
+                  <span className="text-zinc-600 text-sm">{item}</span>
                 </li>
               ))}
             </ul>
@@ -373,18 +373,18 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Employment & Salary */}
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
-            <div className="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <div className="p-5 rounded-2xl bg-white/[0.03] border border-black/5">
               <h3 className="text-sm font-semibold text-zinc-500 mb-2">雇用形態</h3>
-              <p className="text-zinc-300 text-sm whitespace-pre-line">{job.employmentType}</p>
+              <p className="text-zinc-700 text-sm whitespace-pre-line">{job.employmentType}</p>
             </div>
-            <div className="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <div className="p-5 rounded-2xl bg-white/[0.03] border border-black/5">
               <h3 className="text-sm font-semibold text-zinc-500 mb-2">報酬</h3>
-              <p className="text-zinc-300 text-sm whitespace-pre-line">{job.salary}</p>
+              <p className="text-zinc-700 text-sm whitespace-pre-line">{job.salary}</p>
             </div>
           </div>
 
           {/* Apply Button */}
-          <div className="pt-6 border-t border-white/10 text-center">
+          <div className="pt-6 border-t border-black/10 text-center">
             <a
               href={`mailto:hey@moldbreaking.com?subject=${encodeURIComponent(`【応募】${job.title}`)}&body=${encodeURIComponent(`株式会社MoldBreaking 採用担当者様\n\n私は「${job.title}」のポジションに応募したいと考えております。\n\n履歴書と職務経歴書を添付しておりますので、ご確認いただけますと幸いです。\n\nよろしくお願いいたします。`)}
               }`}
@@ -480,7 +480,7 @@ const Careers = () => {
             className="text-center"
           >
             <p className="text-zinc-500 mb-4">An emotional tech company.</p>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink mb-6 leading-tight">
               予算消化の仕事は、もう終わり。<br />
               <span className="text-gradient">成約の最短ルート</span>をつくり、<br />
               10億ブランドを生み出す。
@@ -488,7 +488,7 @@ const Careers = () => {
             <p className="text-xl text-brand-yellow font-semibold mb-4">
               Growth via AI
             </p>
-            <p className="text-zinc-400 leading-relaxed mb-8 max-w-2xl mx-auto">
+            <p className="text-zinc-600 leading-relaxed mb-8 max-w-2xl mx-auto">
               MoldBreakingは、ライブコマースの爆発力（点）を、モール・CRM・AIで"線の高収益事業"へ変えるチームです。
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -511,7 +511,7 @@ const Careers = () => {
       </section>
 
       {/* Why MoldBreaking */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -520,7 +520,7 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               なぜ、今<span className="text-gradient">MoldBreaking</span>なのか
             </h2>
           </motion.div>
@@ -532,13 +532,13 @@ const Careers = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+            <p className="text-zinc-600 text-lg leading-relaxed mb-6">
               多くの企業が、まだ「ライブコマース＝属人的な職人芸」の段階にいます。
             </p>
-            <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+            <p className="text-zinc-600 text-lg leading-relaxed mb-6">
               私たちはすでに、日本トップクラスの成約実績とデータを持ち、その成功を<span className="text-brand-yellow font-medium">muni LIVE.ai（マルチエージェント）</span>によって誰でも再現できる"成長インフラ"へ変換しようとしています。
             </p>
-            <p className="text-white text-lg leading-relaxed">
+            <p className="text-ink text-lg leading-relaxed">
               これは単なるスタートアップではありません。<span className="text-brand-yellow font-medium">労働集約型モデルから、AIインフラモデルへの転換点</span>です。
             </p>
           </motion.div>
@@ -546,7 +546,7 @@ const Careers = () => {
       </section>
 
       {/* 3 Promises */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -555,7 +555,7 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               MoldBreakingが<span className="text-gradient">約束する3つのこと</span>
             </h2>
           </motion.div>
@@ -573,8 +573,8 @@ const Careers = () => {
                 <div className="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center mb-6">
                   <promise.icon className="w-6 h-6 text-brand-yellow" />
                 </div>
-                <h3 className="text-xl font-bold text-white mb-4">{promise.title}</h3>
-                <p className="text-zinc-400 leading-relaxed">{promise.description}</p>
+                <h3 className="text-xl font-bold text-ink mb-4">{promise.title}</h3>
+                <p className="text-zinc-600 leading-relaxed">{promise.description}</p>
               </motion.div>
             ))}
           </div>
@@ -582,7 +582,7 @@ const Careers = () => {
       </section>
 
       {/* Values */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -591,10 +591,10 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               Our <span className="text-gradient">Values</span>
             </h2>
-            <p className="text-zinc-400">Valuesが示す働き方</p>
+            <p className="text-zinc-600">Valuesが示す働き方</p>
           </motion.div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -607,8 +607,8 @@ const Careers = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="p-6 rounded-2xl card-glass text-center"
               >
-                <h3 className="text-lg font-bold text-white mb-2">{value.title}</h3>
-                <p className="text-zinc-400 text-sm">{value.description}</p>
+                <h3 className="text-lg font-bold text-ink mb-2">{value.title}</h3>
+                <p className="text-zinc-600 text-sm">{value.description}</p>
               </motion.div>
             ))}
           </div>
@@ -616,7 +616,7 @@ const Careers = () => {
       </section>
 
       {/* Job Listings */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -633,10 +633,10 @@ const Careers = () => {
             >
               Open Positions
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               募集<span className="text-gradient">ポジション</span>
             </h2>
-            <p className="text-zinc-400">
+            <p className="text-zinc-600">
               各ポジションをクリックして詳細をご確認ください
             </p>
           </motion.div>
@@ -655,14 +655,14 @@ const Careers = () => {
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
-                      <h3 className="text-xl font-bold text-white group-hover:text-brand-yellow transition-colors">
+                      <h3 className="text-xl font-bold text-ink group-hover:text-brand-yellow transition-colors">
                         {job.title}
                       </h3>
                       <span className="px-2 py-0.5 rounded-full bg-brand-yellow/10 text-brand-yellow text-xs">
                         {job.subtitle}
                       </span>
                     </div>
-                    <p className="text-zinc-400 text-sm">{job.tagline}</p>
+                    <p className="text-zinc-600 text-sm">{job.tagline}</p>
                   </div>
                   <div className="flex items-center gap-4 shrink-0">
                     <span className="text-zinc-500 text-xs hidden sm:block">
@@ -678,7 +678,7 @@ const Careers = () => {
       </section>
 
       {/* CXO Recruitment */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -687,10 +687,10 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-4">
               スーパーエリート<span className="text-gradient">CXO募集</span>
             </h2>
-            <p className="text-xl text-zinc-300 mb-2">― 7人で、世界を獲りに行く ―</p>
+            <p className="text-xl text-zinc-700 mb-2">― 7人で、世界を獲りに行く ―</p>
           </motion.div>
 
           <motion.div
@@ -700,10 +700,10 @@ const Careers = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="max-w-3xl mx-auto text-center mb-16"
           >
-            <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-              私たちは、<span className="text-white font-medium">たった7人のCXOで経営中枢を構成し、アメリカNASDAQ上場を目指します。</span>
+            <p className="text-zinc-600 text-lg leading-relaxed mb-6">
+              私たちは、<span className="text-ink font-medium">たった7人のCXOで経営中枢を構成し、アメリカNASDAQ上場を目指します。</span>
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center text-zinc-300">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center text-zinc-700">
               <div className="px-6 py-3 rounded-xl card-glass">
                 <span className="text-brand-yellow font-bold">2030年</span>
                 <span className="ml-2">ユニコーン企業</span>
@@ -727,19 +727,19 @@ const Careers = () => {
                 className={`p-4 rounded-xl border ${
                   seat.open
                     ? 'bg-brand-yellow/10 border-brand-yellow/30'
-                    : 'bg-dark-light border-white/5'
+                    : 'bg-dark-light border-black/5'
                 }`}
               >
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-white font-bold">{seat.title}</span>
+                  <span className="text-ink font-bold">{seat.title}</span>
                   {seat.open && (
-                    <span className="px-2 py-0.5 rounded-full bg-brand-yellow text-dark text-xs font-semibold">
+                    <span className="px-2 py-0.5 rounded-full bg-brand-yellow text-ink text-xs font-semibold">
                       募集中
                     </span>
                   )}
                 </div>
                 <p className="text-zinc-500 text-xs mb-1">{seat.subtitle}</p>
-                <p className="text-zinc-400 text-sm">{seat.desc}</p>
+                <p className="text-zinc-600 text-sm">{seat.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -752,10 +752,10 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h3 className="text-2xl font-bold text-white mb-2">
+            <h3 className="text-2xl font-bold text-ink mb-2">
               CXO Selection Flow
             </h3>
-            <p className="text-zinc-400">― 選考ではなく、相互指名のプロセス ―</p>
+            <p className="text-zinc-600">― 選考ではなく、相互指名のプロセス ―</p>
           </motion.div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -770,8 +770,8 @@ const Careers = () => {
               >
                 <div className="p-4 rounded-xl card-glass h-full">
                   <span className="text-brand-yellow font-bold text-lg">{step.step}</span>
-                  <h4 className="text-white font-semibold mt-2 mb-1">{step.title}</h4>
-                  <p className="text-zinc-400 text-sm mb-2">{step.desc}</p>
+                  <h4 className="text-ink font-semibold mt-2 mb-1">{step.title}</h4>
+                  <p className="text-zinc-600 text-sm mb-2">{step.desc}</p>
                   <p className="text-zinc-500 text-xs">{step.detail}</p>
                 </div>
                 {index < steps.length - 1 && (

@@ -33,7 +33,7 @@ const News = () => {
             >
               News
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               お知らせ
             </h1>
           </motion.div>
@@ -45,7 +45,7 @@ const News = () => {
       </section>
 
       {/* Coming Soon */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -57,10 +57,10 @@ const News = () => {
             <div className="w-20 h-20 rounded-full bg-brand-yellow/10 flex items-center justify-center mx-auto mb-8">
               <Calendar className="w-10 h-10 text-brand-yellow" />
             </div>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               近日公開
             </h2>
-            <p className="text-zinc-400 max-w-md mx-auto">
+            <p className="text-zinc-600 max-w-md mx-auto">
               最新のニュースやお知らせを準備中です。<br />
               しばらくお待ちください。
             </p>

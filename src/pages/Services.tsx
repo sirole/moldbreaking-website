@@ -101,11 +101,11 @@ const Services = () => {
             >
               Services
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               <span className="text-gradient">成約の最短ルート</span>を、<br />
               設計して実装する。
             </h1>
-            <p className="text-zinc-400 text-lg leading-relaxed">
+            <p className="text-zinc-600 text-lg leading-relaxed">
               戦略設計からライブ運用、AI基盤まで。目的に合わせて、最短距離で成果へ導きます。
             </p>
           </motion.div>
@@ -138,11 +138,11 @@ const Services = () => {
                     <span className="text-brand-yellow text-sm font-medium">{service.subtitle}</span>
                   </div>
                   
-                  <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+                  <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-4">
                     {service.title}
                   </h2>
                   
-                  <p className="text-zinc-400 text-lg leading-relaxed mb-8">
+                  <p className="text-zinc-600 text-lg leading-relaxed mb-8">
                     {service.description}
                   </p>
 
@@ -153,7 +153,7 @@ const Services = () => {
                         <div className="w-5 h-5 rounded-full bg-brand-yellow/10 flex items-center justify-center flex-shrink-0">
                           <Check className="w-3 h-3 text-brand-yellow" />
                         </div>
-                        <span className="text-zinc-300 text-sm">{feature}</span>
+                        <span className="text-zinc-700 text-sm">{feature}</span>
                       </div>
                     ))}
                   </div>
@@ -161,11 +161,11 @@ const Services = () => {
                   {/* Process (for brand management) */}
                   {service.process && (
                     <div className="mb-8">
-                      <h3 className="text-white font-semibold mb-4">進め方</h3>
+                      <h3 className="text-ink font-semibold mb-4">進め方</h3>
                       <div className="flex flex-wrap gap-2">
                         {service.process.map((step, i) => (
                           <div key={step} className="flex items-center">
-                            <span className="px-3 py-1 rounded-full bg-white/5 text-zinc-300 text-sm border border-white/5">
+                            <span className="px-3 py-1 rounded-full bg-black/5 text-zinc-700 text-sm border border-black/5">
                               {step}
                             </span>
                             {i < service.process.length - 1 && (
@@ -179,20 +179,20 @@ const Services = () => {
 
                   {/* Compliance (for live commerce) */}
                   {service.compliance && (
-                    <div className="p-4 rounded-xl bg-white/5 border border-white/5 mb-8">
-                      <p className="text-zinc-400 text-sm">{service.compliance}</p>
+                    <div className="p-4 rounded-xl bg-black/5 border border-black/5 mb-8">
+                      <p className="text-zinc-600 text-sm">{service.compliance}</p>
                     </div>
                   )}
 
                   {/* Pricing (for muni LIVE.ai) */}
                   {service.pricing && (
                     <div className="mb-8">
-                      <h3 className="text-white font-semibold mb-4">導入形態</h3>
+                      <h3 className="text-ink font-semibold mb-4">導入形態</h3>
                       <div className="space-y-3">
                         {service.pricing.map((price) => (
-                          <div key={price.type} className="flex items-start gap-3 p-3 rounded-xl bg-white/5 border border-white/5">
+                          <div key={price.type} className="flex items-start gap-3 p-3 rounded-xl bg-black/5 border border-black/5">
                             <span className="text-brand-yellow font-semibold text-sm">{price.type}</span>
-                            <span className="text-zinc-400 text-sm">{price.desc}</span>
+                            <span className="text-zinc-600 text-sm">{price.desc}</span>
                           </div>
                         ))}
                       </div>
@@ -212,7 +212,7 @@ const Services = () => {
                 <div className={`relative ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
                   <div className={`aspect-square rounded-3xl bg-gradient-to-br ${service.gradient} p-1`}>
                     <div className="w-full h-full rounded-3xl bg-dark-light flex items-center justify-center">
-                      <service.icon className="w-32 h-32 text-white/10" />
+                      <service.icon className="w-32 h-32 text-ink/10" />
                     </div>
                   </div>
                   <div className={`absolute -inset-4 bg-gradient-to-br ${service.gradient} opacity-10 blur-3xl -z-10`} />

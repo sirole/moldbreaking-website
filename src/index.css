@@ -6,24 +6,24 @@
 
 @layer base {
   :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 100%;
-    --card: 0 0% 6%;
-    --card-foreground: 0 0% 100%;
-    --popover: 0 0% 6%;
-    --popover-foreground: 0 0% 100%;
+    --background: 220 9% 96%;
+    --foreground: 225 10% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 10% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 10% 11%;
     --primary: 52 100% 57%;
     --primary-foreground: 0 0% 0%;
-    --secondary: 0 0% 10%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 65%;
+    --secondary: 220 9% 94%;
+    --secondary-foreground: 225 10% 11%;
+    --muted: 220 9% 93%;
+    --muted-foreground: 228 6% 40%;
     --accent: 52 100% 57%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
+    --border: 220 9% 88%;
+    --input: 220 9% 88%;
     --ring: 52 100% 57%;
     --radius: 0.625rem;
   }
@@ -37,7 +37,7 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-dark text-white font-sans antialiased;
+    @apply bg-dark text-ink font-sans antialiased;
     font-family: 'Noto Sans JP', 'Inter', sans-serif;
   }
 }
@@ -48,7 +48,7 @@
   }
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background: linear-gradient(135deg, #FFE225, #FFD700, #FFB800);
+    background: linear-gradient(135deg, #EAB308, #CA8A04, #B45309);
   }
   .bg-gradient-brand {
     background: linear-gradient(135deg, #FFE225, #FFD700, #FFB800);

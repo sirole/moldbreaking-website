@@ -80,10 +80,10 @@ const CoreServices = () => {
           >
             Services
           </motion.span>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-4">
             <span className="text-gradient">3つのコア</span>事業
           </h2>
-          <p className="text-zinc-400 text-lg max-w-2xl mx-auto">
+          <p className="text-zinc-600 text-lg max-w-2xl mx-auto">
             ブランドマネジメント、ライブコマース、AI基盤を組み合わせ、
             状況に応じた最適解を提案します。
           </p>
@@ -104,7 +104,7 @@ const CoreServices = () => {
             >
               <Link to={service.link} className="block h-full">
                 <Card3D className="group h-full">
-                  <div className="h-full rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 overflow-hidden hover:border-brand-yellow/30 transition-all duration-500">
+                  <div className="h-full rounded-3xl bg-black/5 backdrop-blur-xl border border-black/10 overflow-hidden hover:border-brand-yellow/30 transition-all duration-500">
                     {/* Image */}
                     <div className="relative h-48 overflow-hidden">
                       <motion.div 
@@ -117,26 +117,26 @@ const CoreServices = () => {
                       
                       {/* Icon Badge */}
                       <div className={`absolute top-4 left-4 w-12 h-12 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center shadow-lg`}>
-                        <service.icon className="w-6 h-6 text-dark" />
+                        <service.icon className="w-6 h-6 text-ink" />
                       </div>
                       
                       {/* Stats Badge */}
-                      <div className="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/10">
+                      <div className="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-black/10 backdrop-blur-md border border-black/10">
                         <span className="text-brand-yellow font-bold">{service.stats.value}</span>
-                        <span className="text-zinc-400 text-xs ml-1">{service.stats.label}</span>
+                        <span className="text-zinc-600 text-xs ml-1">{service.stats.label}</span>
                       </div>
                     </div>
 
                     {/* Content */}
                     <div className="p-6">
                       <div className="mb-4">
-                        <h3 className="text-xl font-bold text-white mb-1 group-hover:text-brand-yellow transition-colors">
+                        <h3 className="text-xl font-bold text-ink mb-1 group-hover:text-brand-yellow transition-colors">
                           {service.title}
                         </h3>
                         <p className="text-sm text-zinc-500">{service.subtitle}</p>
                       </div>
 
-                      <p className="text-zinc-400 text-sm leading-relaxed mb-4">
+                      <p className="text-zinc-600 text-sm leading-relaxed mb-4">
                         {service.description}
                       </p>
 
@@ -145,7 +145,7 @@ const CoreServices = () => {
                         {service.features.map((feature) => (
                           <span
                             key={feature}
-                            className="px-3 py-1 rounded-full bg-white/5 text-zinc-400 text-xs border border-white/5 hover:border-brand-yellow/30 hover:text-brand-yellow transition-colors"
+                            className="px-3 py-1 rounded-full bg-black/5 text-zinc-600 text-xs border border-black/5 hover:border-brand-yellow/30 hover:text-brand-yellow transition-colors"
                           >
                             {feature}
                           </span>

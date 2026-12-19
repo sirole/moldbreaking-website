@@ -91,7 +91,7 @@ const ProblemSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
+              className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink leading-tight mb-6"
             >
               私たちが
               <br />
@@ -103,7 +103,7 @@ const ProblemSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-zinc-400 text-lg leading-relaxed"
+              className="text-zinc-600 text-lg leading-relaxed"
             >
               越境・国内問わず、ライブコマースの現場は「経験と勘」に依存し、ROIがブラックボックス化しがちです。
             </motion.p>
@@ -113,7 +113,7 @@ const ProblemSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="text-zinc-400 text-lg leading-relaxed mt-4"
+              className="text-zinc-600 text-lg leading-relaxed mt-4"
             >
               私たちはその不確実性を、<span className="text-brand-yellow font-medium">データと仕組みで"確定的な成長"</span>へ変えます。
             </motion.p>
@@ -133,13 +133,13 @@ const ProblemSection = () => {
                 }}
               >
                 <Card3D className="group">
-                  <div className="p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-brand-yellow/30 transition-all duration-500">
+                  <div className="p-6 rounded-2xl bg-black/5 backdrop-blur-xl border border-black/10 hover:border-brand-yellow/30 transition-all duration-500">
                     <div className="flex items-start gap-4">
                       <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${challenge.color} flex items-center justify-center flex-shrink-0 shadow-lg shadow-${challenge.color.split('-')[1]}/20`}>
-                        <challenge.icon className="w-7 h-7 text-white" />
+                        <challenge.icon className="w-7 h-7 text-ink" />
                       </div>
                       <div className="flex-1">
-                        <h3 className="text-white font-semibold text-lg mb-2 group-hover:text-brand-yellow transition-colors">
+                        <h3 className="text-ink font-semibold text-lg mb-2 group-hover:text-brand-yellow transition-colors">
                           {challenge.title}
                         </h3>
                         <p className="text-zinc-500">
@@ -147,7 +147,7 @@ const ProblemSection = () => {
                         </p>
                       </div>
                       <motion.div 
-                        className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+                        className="w-8 h-8 rounded-full bg-black/5 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
                         whileHover={{ scale: 1.1 }}
                       >
                         <span className="text-brand-yellow text-lg">→</span>

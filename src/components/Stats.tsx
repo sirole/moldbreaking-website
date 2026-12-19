@@ -125,13 +125,13 @@ const Stats = () => {
             >
               Achievement
             </motion.span>
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink leading-tight mb-6">
               <span className="text-gradient">実績</span>と信頼
             </h2>
-            <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+            <p className="text-zinc-600 text-lg leading-relaxed mb-6">
               日本トップクラスの成約データと運用ノウハウを起点に、ブランドの立ち上げからスケールまでを支援してきました。
             </p>
-            <p className="text-zinc-400 text-lg leading-relaxed">
+            <p className="text-zinc-600 text-lg leading-relaxed">
               私たちは<span className="text-brand-yellow font-medium">「これから試す」のではなく、すでに勝っている手法をAIで拡大</span>します。
             </p>
           </motion.div>
@@ -149,7 +149,7 @@ const Stats = () => {
                   delay: index * 0.1,
                 }}
                 whileHover={{ y: -8, scale: 1.02 }}
-                className="group p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-brand-yellow/30 transition-all duration-500 cursor-pointer"
+                className="group p-6 rounded-2xl bg-black/5 backdrop-blur-xl border border-black/10 hover:border-brand-yellow/30 transition-all duration-500 cursor-pointer"
               >
                 <div className="text-4xl mb-3">{stat.icon}</div>
                 <div className="text-3xl sm:text-4xl font-bold text-gradient mb-2">

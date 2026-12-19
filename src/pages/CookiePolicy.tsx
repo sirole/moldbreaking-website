@@ -32,7 +32,7 @@ const CookiePolicy = () => {
             >
               Legal
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               クッキーポリシー
             </h1>
           </motion.div>
@@ -44,7 +44,7 @@ const CookiePolicy = () => {
       </section>
 
       {/* Content */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -53,37 +53,37 @@ const CookiePolicy = () => {
             transition={{ duration: 0.6 }}
             className="prose prose-invert max-w-none"
           >
-            <div className="space-y-8 text-zinc-300">
+            <div className="space-y-8 text-zinc-700">
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">1. クッキーとは</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">1. クッキーとは</h2>
                 <p className="leading-relaxed">
                   クッキー（Cookie）とは、ウェブサイトを訪問した際に、ユーザーのブラウザに保存される小さなテキストファイルです。クッキーを使用することで、ウェブサイトはユーザーの訪問履歴や設定を記憶し、より快適な閲覧体験を提供することができます。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">2. クッキーの種類</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">2. クッキーの種類</h2>
                 <div className="space-y-4">
                   <div>
-                    <h3 className="text-lg font-semibold text-white mb-2">必須クッキー</h3>
+                    <h3 className="text-lg font-semibold text-ink mb-2">必須クッキー</h3>
                     <p className="leading-relaxed">
                       ウェブサイトの基本的な機能を提供するために必要なクッキーです。これらのクッキーが無効な場合、一部の機能が正常に動作しない可能性があります。
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-white mb-2">分析・パフォーマンスクッキー</h3>
+                    <h3 className="text-lg font-semibold text-ink mb-2">分析・パフォーマンスクッキー</h3>
                     <p className="leading-relaxed">
                       ウェブサイトの利用状況を分析し、改善するために使用するクッキーです。これらのクッキーにより、訪問者数、ページビュー、エラー発生状況等を把握することができます。
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-white mb-2">機能性クッキー</h3>
+                    <h3 className="text-lg font-semibold text-ink mb-2">機能性クッキー</h3>
                     <p className="leading-relaxed">
                       ユーザーの設定や選択を記憶し、よりパーソナライズされた体験を提供するクッキーです。例えば、言語設定や地域設定の記憶などに使用されます。
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-white mb-2">ターゲティングクッキー</h3>
+                    <h3 className="text-lg font-semibold text-ink mb-2">ターゲティングクッキー</h3>
                     <p className="leading-relaxed">
                       ユーザーの興味や行動に基づいて、関連性の高い広告を表示するために使用するクッキーです。これらのクッキーは、ユーザーの許可に基づいて設定されます。
                     </p>
@@ -92,7 +92,7 @@ const CookiePolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">3. 当社が使用するクッキー</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">3. 当社が使用するクッキー</h2>
                 <p className="leading-relaxed mb-4">
                   MoldBreaking株式会社（以下「当社」）のウェブサイトでは、以下の目的でクッキーを使用しています：
                 </p>
@@ -105,7 +105,7 @@ const CookiePolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">4. サードパーティークッキー</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">4. サードパーティークッキー</h2>
                 <p className="leading-relaxed">
                   当社のウェブサイトでは、以下の第三者サービスによるクッキーが使用される場合があります：
                 </p>
@@ -119,26 +119,26 @@ const CookiePolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">5. クッキーの管理方法</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">5. クッキーの管理方法</h2>
                 <p className="leading-relaxed mb-4">
                   ユーザーは、ブラウザの設定を変更することで、クッキーの使用を管理することができます。以下は主要ブラウザでのクッキー設定方法です：
                 </p>
                 <div className="space-y-3">
-                  <div className="p-4 rounded-xl bg-white/5">
-                    <p className="text-white font-medium">Google Chrome</p>
-                    <p className="text-zinc-400 text-sm mt-1">
+                  <div className="p-4 rounded-xl bg-black/5">
+                    <p className="text-ink font-medium">Google Chrome</p>
+                    <p className="text-zinc-600 text-sm mt-1">
                       設定 → プライバシーとセキュリティ → Cookieとその他のサイトデータ
                     </p>
                   </div>
-                  <div className="p-4 rounded-xl bg-white/5">
-                    <p className="text-white font-medium">Safari</p>
-                    <p className="text-zinc-400 text-sm mt-1">
+                  <div className="p-4 rounded-xl bg-black/5">
+                    <p className="text-ink font-medium">Safari</p>
+                    <p className="text-zinc-600 text-sm mt-1">
                       設定 → プライバシー → CookieとWebサイトのデータ
                     </p>
                   </div>
-                  <div className="p-4 rounded-xl bg-white/5">
-                    <p className="text-white font-medium">Firefox</p>
-                    <p className="text-zinc-400 text-sm mt-1">
+                  <div className="p-4 rounded-xl bg-black/5">
+                    <p className="text-ink font-medium">Firefox</p>
+                    <p className="text-zinc-600 text-sm mt-1">
                       設定 → プライバシーとセキュリティ → Cookieとサイトデータ
                     </p>
                   </div>
@@ -149,24 +149,24 @@ const CookiePolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">6. クッキーポリシーの変更</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">6. クッキーポリシーの変更</h2>
                 <p className="leading-relaxed">
                   当社は、必要に応じて本クッキーポリシーを変更することがあります。変更した場合は、ウェブサイト上で告知いたします。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">7. お問い合わせ</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">7. お問い合わせ</h2>
                 <p className="leading-relaxed">
                   クッキーの使用に関するお問い合わせは、以下までご連絡ください：
                 </p>
-                <div className="mt-4 p-4 rounded-xl bg-white/5">
-                  <p className="text-white font-semibold">MoldBreaking株式会社</p>
-                  <p className="text-zinc-400 mt-2">メール：hey@moldbreaking.com</p>
+                <div className="mt-4 p-4 rounded-xl bg-black/5">
+                  <p className="text-ink font-semibold">MoldBreaking株式会社</p>
+                  <p className="text-zinc-600 mt-2">メール：hey@moldbreaking.com</p>
                 </div>
               </section>
 
-              <section className="pt-8 border-t border-white/5">
+              <section className="pt-8 border-t border-black/5">
                 <p className="text-zinc-500 text-sm">
                   制定日：2024年10月1日<br />
                   最終更新日：2024年10月1日

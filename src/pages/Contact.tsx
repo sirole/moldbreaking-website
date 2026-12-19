@@ -76,10 +76,10 @@ const Contact = () => {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               <span className="text-gradient">最短ルート</span>の相談から。
             </h1>
-            <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto">
+            <p className="text-zinc-600 text-lg leading-relaxed max-w-2xl mx-auto">
               課題をヒアリングし、最短距離で成果へつなぐ提案をします。
             </p>
           </motion.div>
@@ -91,7 +91,7 @@ const Contact = () => {
       </section>
 
       {/* Contact Form */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16">
             {/* Form */}
@@ -106,10 +106,10 @@ const Contact = () => {
                   <div className="w-16 h-16 rounded-full bg-brand-yellow/20 flex items-center justify-center mx-auto mb-6">
                     <Check className="w-8 h-8 text-brand-yellow" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">
+                  <h3 className="text-2xl font-bold text-ink mb-4">
                     お問い合わせありがとうございます
                   </h3>
-                  <p className="text-zinc-400">
+                  <p className="text-zinc-600">
                     メールアプリが開きます。内容をご確認の上、送信してください。
                   </p>
                 </div>
@@ -117,7 +117,7 @@ const Contact = () => {
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-zinc-400 text-sm mb-2">
+                      <label className="block text-zinc-600 text-sm mb-2">
                         お名前 <span className="text-brand-yellow">*</span>
                       </label>
                       <input
@@ -126,12 +126,12 @@ const Contact = () => {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
                         placeholder="山田 太郎"
                       />
                     </div>
                     <div>
-                      <label className="block text-zinc-400 text-sm mb-2">
+                      <label className="block text-zinc-600 text-sm mb-2">
                         会社名
                       </label>
                       <input
@@ -139,7 +139,7 @@ const Contact = () => {
                         name="company"
                         value={formData.company}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
                         placeholder="株式会社〇〇"
                       />
                     </div>
@@ -147,7 +147,7 @@ const Contact = () => {
 
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-zinc-400 text-sm mb-2">
+                      <label className="block text-zinc-600 text-sm mb-2">
                         メールアドレス <span className="text-brand-yellow">*</span>
                       </label>
                       <input
@@ -156,12 +156,12 @@ const Contact = () => {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
                         placeholder="example@company.com"
                       />
                     </div>
                     <div>
-                      <label className="block text-zinc-400 text-sm mb-2">
+                      <label className="block text-zinc-600 text-sm mb-2">
                         電話番号
                       </label>
                       <input
@@ -169,14 +169,14 @@ const Contact = () => {
                         name="phone"
                         value={formData.phone}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
                         placeholder="03-6384-5001"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-zinc-400 text-sm mb-2">
+                    <label className="block text-zinc-600 text-sm mb-2">
                       お問い合わせ種別 <span className="text-brand-yellow">*</span>
                     </label>
                     <select
@@ -184,7 +184,7 @@ const Contact = () => {
                       value={formData.inquiryType}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white focus:outline-none focus:border-brand-yellow/50 transition-colors appearance-none cursor-pointer"
+                      className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink focus:outline-none focus:border-brand-yellow/50 transition-colors appearance-none cursor-pointer"
                     >
                       <option value="" className="bg-dark-light">選択してください</option>
                       {inquiryTypes.map((type) => (
@@ -196,7 +196,7 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <label className="block text-zinc-400 text-sm mb-2">
+                    <label className="block text-zinc-600 text-sm mb-2">
                       お問い合わせ内容 <span className="text-brand-yellow">*</span>
                     </label>
                     <textarea
@@ -205,7 +205,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       rows={6}
-                      className="w-full px-4 py-3 rounded-xl bg-dark-light border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors resize-none"
+                      className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors resize-none"
                       placeholder="お問い合わせ内容をご記入ください..."
                     />
                   </div>
@@ -230,7 +230,7 @@ const Contact = () => {
               className="space-y-8"
             >
               <div>
-                <h3 className="text-white font-semibold mb-6">
+                <h3 className="text-ink font-semibold mb-6">
                   お問い合わせ先
                 </h3>
                 <div className="space-y-6">
@@ -240,7 +240,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-zinc-500 text-sm mb-1">メール</p>
-                      <p className="text-white">hey@moldbreaking.com</p>
+                      <p className="text-ink">hey@moldbreaking.com</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
@@ -249,7 +249,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-zinc-500 text-sm mb-1">電話</p>
-                      <p className="text-white">03-6384-5001</p>
+                      <p className="text-ink">03-6384-5001</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
@@ -258,18 +258,18 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-zinc-500 text-sm mb-1">所在地</p>
-                      <p className="text-white">〒150-0046</p>
-                      <p className="text-white">東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102</p>
+                      <p className="text-ink">〒150-0046</p>
+                      <p className="text-ink">東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102</p>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div className="p-6 rounded-2xl card-glass">
-                <h4 className="text-white font-semibold mb-4">
+                <h4 className="text-ink font-semibold mb-4">
                   対応時間について
                 </h4>
-                <p className="text-zinc-400 text-sm leading-relaxed">
+                <p className="text-zinc-600 text-sm leading-relaxed">
                   お問い合わせいただいた順に、通常3営業日以内にご返信いたします。
                   混雑状況により、お時間をいただく場合がございますことをご了承ください。
                 </p>

@@ -41,12 +41,13 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        // Custom brand colors - Yellow theme
+        // Custom brand colors - Yellow theme (Light Gray base)
         dark: {
-          DEFAULT: '#0a0a0a',
-          light: '#111111',
-          lighter: '#1a1a1a',
+          DEFAULT: '#F3F4F6',
+          light: '#FFFFFF',
+          lighter: '#E8EAEF',
         },
+        ink: '#17181C',
         brand: {
           yellow: '#FFE225',
           gold: '#FFD700',

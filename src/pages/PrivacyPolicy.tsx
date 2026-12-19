@@ -32,7 +32,7 @@ const PrivacyPolicy = () => {
             >
               Legal
             </motion.span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               プライバシーポリシー
             </h1>
           </motion.div>
@@ -44,7 +44,7 @@ const PrivacyPolicy = () => {
       </section>
 
       {/* Content */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -53,23 +53,23 @@ const PrivacyPolicy = () => {
             transition={{ duration: 0.6 }}
             className="prose prose-invert max-w-none"
           >
-            <div className="space-y-8 text-zinc-300">
+            <div className="space-y-8 text-zinc-700">
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">1. はじめに</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">1. はじめに</h2>
                 <p className="leading-relaxed">
                   MoldBreaking株式会社（以下「当社」）は、お客様の個人情報の重要性を認識し、個人情報の保護に関する法律その他の関連法令を遵守するとともに、以下のプライバシーポリシーに従い、個人情報の適切な取り扱いおよび保護に努めます。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">2. 個人情報の定義</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">2. 個人情報の定義</h2>
                 <p className="leading-relaxed">
                   本プライバシーポリシーにおいて「個人情報」とは、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日その他の記述等により特定の個人を識別することができるもの（他の情報と容易に照合することができ、それにより特定の個人を識別することができるものを含みます）を指します。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">3. 個人情報の収集</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">3. 個人情報の収集</h2>
                 <p className="leading-relaxed mb-4">
                   当社は、以下の方法で個人情報を収集することがあります：
                 </p>
@@ -83,7 +83,7 @@ const PrivacyPolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">4. 収集する個人情報の項目</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">4. 収集する個人情報の項目</h2>
                 <p className="leading-relaxed mb-4">
                   当社が収集する個人情報の項目は以下の通りです：
                 </p>
@@ -98,7 +98,7 @@ const PrivacyPolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">5. 個人情報の利用目的</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">5. 個人情報の利用目的</h2>
                 <p className="leading-relaxed mb-4">
                   当社は、収集した個人情報を以下の目的で利用します：
                 </p>
@@ -113,7 +113,7 @@ const PrivacyPolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">6. 個人情報の第三者提供</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">6. 個人情報の第三者提供</h2>
                 <p className="leading-relaxed">
                   当社は、以下のいずれかに該当する場合を除き、お客様の個人情報を第三者に提供しません：
                 </p>
@@ -126,46 +126,46 @@ const PrivacyPolicy = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">7. 個人情報の管理</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">7. 個人情報の管理</h2>
                 <p className="leading-relaxed">
                   当社は、個人情報の正確性を保ち、不正アクセス、紛失、破壊、改ざん、漏洩などを防止するため、適切な安全対策を講じます。また、個人情報を取り扱う従業員に対して、教育・啓発活動を実施し、個人情報の適切な管理に努めます。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">8. 個人情報の開示・訂正・削除</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">8. 個人情報の開示・訂正・削除</h2>
                 <p className="leading-relaxed">
                   お客様は、当社が保有する自己の個人情報について、開示、訂正、追加、削除、利用停止等を請求することができます。請求を希望される場合は、下記のお問い合わせ先までご連絡ください。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">9. Cookieの使用</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">9. Cookieの使用</h2>
                 <p className="leading-relaxed">
                   当社のウェブサイトでは、お客様により良いサービスを提供するため、Cookieを使用することがあります。Cookieの使用を希望されない場合は、ブラウザの設定で無効にすることができます。ただし、Cookieを無効にした場合、一部のサービスが正常に機能しない可能性があります。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">10. プライバシーポリシーの変更</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">10. プライバシーポリシーの変更</h2>
                 <p className="leading-relaxed">
                   当社は、必要に応じて本プライバシーポリシーを変更することがあります。変更した場合は、ウェブサイト上で告知いたします。
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl font-bold text-white mb-4">11. お問い合わせ</h2>
+                <h2 className="text-2xl font-bold text-ink mb-4">11. お問い合わせ</h2>
                 <p className="leading-relaxed">
                   個人情報の取り扱いに関するお問い合わせは、以下までご連絡ください：
                 </p>
-                <div className="mt-4 p-4 rounded-xl bg-white/5">
-                  <p className="text-white font-semibold">MoldBreaking株式会社</p>
-                  <p className="text-zinc-400 mt-2">〒150-0046 東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102</p>
-                  <p className="text-zinc-400 mt-1">メール：hey@moldbreaking.com</p>
+                <div className="mt-4 p-4 rounded-xl bg-black/5">
+                  <p className="text-ink font-semibold">MoldBreaking株式会社</p>
+                  <p className="text-zinc-600 mt-2">〒150-0046 東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102</p>
+                  <p className="text-zinc-600 mt-1">メール：hey@moldbreaking.com</p>
                 </div>
               </section>
 
-              <section className="pt-8 border-t border-white/5">
+              <section className="pt-8 border-t border-black/5">
                 <p className="text-zinc-500 text-sm">
                   制定日：2024年10月1日<br />
                   最終更新日：2026年3月1日

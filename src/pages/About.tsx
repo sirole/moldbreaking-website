@@ -9,10 +9,10 @@ const About = () => {
     { label: '所在地', value: '〒150-0046 東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102' },
     { label: 'スタジオ', value: '〒340-0034 埼玉県草加市氷川町2127-13 ケイユ―ビル5階A' },
     { label: '電話', value: '03-6804-7500' },
-    { label: '代表者', value: '代表取締役社長 原 朝未' },
+    { label: '代表者', value: '代表取締役 原 朝未（上司のあさみ）' },
     { label: 'エリート', value: '7名（2026年現在）' },
     { label: '外部組織', value: '50名超え' },
-    { label: '事業内容', value: 'ブランドグロース事業・クリエイターグロース事業・AI基盤' },
+    { label: '事業内容', value: 'ライブコマース支援・自社ブランド（TOMACHO）・暮らしのAIパートナー（UQIYO／muniCARE）・海外事業' },
   ];
 
   const evolution = [
@@ -46,6 +46,12 @@ const About = () => {
       subtitle: 'AI基盤事業 社内全面始動',
       desc: '経験を構造へ。構造をAIへ。',
     },
+    {
+      year: '2026.12',
+      title: 'An Emotional Tech Company',
+      subtitle: 'UQIYO（暮らしのAIパートナー）・TOMACHO・LIVEWALL 事業計画発表',
+      desc: 'TikTokで磨いた知見を、暮らしへ。',
+    },
   ];
 
   return (
@@ -75,7 +81,7 @@ const About = () => {
             className="text-center"
           >
             <p className="text-zinc-500 mb-4">An emotional tech company.</p>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
               感性とテクノロジーで、<br />
               <span className="text-gradient">取引の新しいルール</span>をつくる。
             </h1>
@@ -88,7 +94,7 @@ const About = () => {
       </section>
 
       {/* Mission */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -107,13 +113,13 @@ const About = () => {
               >
                 Mission
               </motion.span>
-              <h2 className="text-3xl font-bold text-white mb-6">
+              <h2 className="text-3xl font-bold text-ink mb-6">
                 ミッション
               </h2>
-              <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+              <p className="text-zinc-600 text-lg leading-relaxed mb-6">
                 MoldBreakingは、ブランドの成長を<span className="text-brand-yellow font-medium">"確定的な作業"</span>に変えるために存在します。
               </p>
-              <p className="text-zinc-400 text-lg leading-relaxed">
+              <p className="text-zinc-600 text-lg leading-relaxed">
                 日本で磨いた売れる文法と成約データを基盤に、運用とAIの両輪で、再現可能な成長を提供します。
               </p>
             </div>
@@ -133,7 +139,7 @@ const About = () => {
                   className="p-6 rounded-2xl card-glass text-center"
                 >
                   <item.icon className="w-8 h-8 text-brand-yellow mx-auto mb-3" />
-                  <h3 className="text-white font-semibold mb-1">{item.title}</h3>
+                  <h3 className="text-ink font-semibold mb-1">{item.title}</h3>
                   <p className="text-zinc-500 text-sm">{item.desc}</p>
                 </motion.div>
               ))}
@@ -143,7 +149,7 @@ const About = () => {
       </section>
 
       {/* Company Info */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -161,7 +167,7 @@ const About = () => {
             >
               Company
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               会社概要
             </h2>
           </motion.div>
@@ -177,10 +183,10 @@ const About = () => {
               {companyInfo.map((item) => (
                 <div
                   key={item.label}
-                  className="flex justify-between py-4 border-b border-white/5"
+                  className="flex justify-between py-4 border-b border-black/5"
                 >
                   <span className="text-zinc-500">{item.label}</span>
-                  <span className="text-white text-right">{item.value}</span>
+                  <span className="text-ink text-right">{item.value}</span>
                 </div>
               ))}
             </div>
@@ -189,7 +195,7 @@ const About = () => {
       </section>
 
       {/* Founders Section - Compact Layout */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -207,7 +213,7 @@ const About = () => {
             >
               Leadership
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               創業者
             </h2>
           </motion.div>
@@ -234,34 +240,35 @@ const About = () => {
               {/* Content */}
               <div className="text-center mb-6">
                 <span className="px-3 py-1 rounded-full bg-brand-yellow/10 text-brand-yellow text-xs mb-3 inline-block">
-                  代表取締役社長
+                  代表取締役・トップライブコマーサー
                 </span>
-                <h3 className="text-2xl font-bold text-white">上司のあさみ</h3>
+                <h3 className="text-2xl font-bold text-ink">上司のあさみ</h3>
                 <p className="text-zinc-500 text-sm">JOSHINO ASAMI</p>
               </div>
 
               <div className="p-3 rounded-xl bg-brand-yellow/5 border border-brand-yellow/20 mb-4">
                 <p className="text-brand-yellow text-xs font-medium mb-1">Live Commerce Visionary</p>
-                <p className="text-white text-sm">健康で美しい、を世界基準へ。</p>
+                <p className="text-ink text-sm">健康で美しい、を世界基準へ。</p>
               </div>
 
-              <p className="text-zinc-400 text-sm leading-relaxed mb-4">
+              <p className="text-zinc-600 text-sm leading-relaxed mb-4">
                 "売る人"ではなく、ライブを通してWOW（驚嘆）を届ける存在。
               </p>
 
               <div className="space-y-3">
                 <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
                   <span className="text-brand-yellow text-xs font-medium shrink-0 sm:w-16">Concept</span>
-                  <p className="text-zinc-300 text-sm">健康で美しい</p>
+                  <p className="text-zinc-700 text-sm">健康で美しい</p>
                 </div>
                 <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
                   <span className="text-brand-yellow text-xs font-medium shrink-0 sm:w-16">Core Value</span>
-                  <p className="text-zinc-300 text-sm break-words">ライブを通してWOWを届けよ</p>
+                  <p className="text-zinc-700 text-sm break-words">ライブを通してWOWを届けよ</p>
                 </div>
               </div>
 
-              <div className="mt-4 pt-4 border-t border-white/10">
-                <p className="text-zinc-500 text-xs">2026年、Growth via AI ビジョンでMoldBreaking代表取締役に就任</p>
+              <div className="mt-4 pt-4 border-t border-black/10 space-y-2">
+                <p className="text-zinc-600 text-xs font-semibold">TikTok Shop Japan Awards 2026 受賞 — Best LIVE Commerce Creator</p>
+                <p className="text-zinc-500 text-xs">美容・ウェルネス売上首位、「インナーケアの女王」とも称される。100ブランド超と協業。SPRXでは5時間でGMV5,500万円の販売実績。</p>
               </div>
             </motion.div>
 
@@ -285,19 +292,19 @@ const About = () => {
               {/* Content */}
               <div className="text-center mb-6">
                 <span className="px-3 py-1 rounded-full bg-brand-yellow/10 text-brand-yellow text-xs mb-3 inline-block">
-                  Founder & CEO
+                  創業者・ブランド戦略
                 </span>
-                <h3 className="text-2xl font-bold text-white">郭 兮若</h3>
+                <h3 className="text-2xl font-bold text-ink">郭 兮若</h3>
                 <p className="text-zinc-500 text-sm">KAKU KEIJAKU</p>
               </div>
 
               <div className="p-3 rounded-xl bg-brand-yellow/5 border border-brand-yellow/20 mb-4">
                 <p className="text-brand-yellow text-xs font-medium mb-1">Break the Mold.</p>
-                <p className="text-white text-xs">From Cross-Border Operator</p>
-                <p className="text-white text-xs">to AI Infrastructure Builder.</p>
+                <p className="text-ink text-xs">From Cross-Border Operator</p>
+                <p className="text-ink text-xs">to AI Infrastructure Builder.</p>
               </div>
 
-              <p className="text-zinc-400 text-sm leading-relaxed mb-4">
+              <p className="text-zinc-600 text-sm leading-relaxed mb-4">
                 中国出身、早稲田大学中退、日本在住20年。2014年 MoldBreaking創業。
               </p>
 
@@ -309,13 +316,14 @@ const About = () => {
                 ].map((phase) => (
                   <div key={phase.num} className="flex items-center gap-2">
                     <span className="text-brand-yellow text-xs font-bold">{phase.num}</span>
-                    <p className="text-zinc-300 text-xs">{phase.title}</p>
+                    <p className="text-zinc-700 text-xs">{phase.title}</p>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-4 pt-4 border-t border-white/10">
-                <p className="text-zinc-500 text-xs">2030 Vision | All in AI. 世界ブランド向けAI Infrastructure構築</p>
+              <div className="mt-4 pt-4 border-t border-black/10 space-y-2">
+                <p className="text-zinc-600 text-xs font-semibold">Forbes CHINA グローバル化を牽引する人物 TOP30</p>
+                <p className="text-zinc-500 text-xs">海外美容ブランドの日本展開を設計。ライブコマース・ECから店頭展開まで一貫してプロデュース。前職では2025年に日本で上場したベンチャー企業に5年間在籍し、シリコンバレーの米国支社の立ち上げから運営・統括を担った。</p>
               </div>
             </motion.div>
           </div>
@@ -323,7 +331,7 @@ const About = () => {
       </section>
 
       {/* Company Evolution */}
-      <section className="section-padding border-t border-white/5">
+      <section className="section-padding border-t border-black/5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -341,7 +349,7 @@ const About = () => {
             >
               Evolution
             </motion.span>
-            <h2 className="text-3xl font-bold text-white mb-4">
+            <h2 className="text-3xl font-bold text-ink mb-4">
               Company Evolution
             </h2>
           </motion.div>
@@ -361,15 +369,15 @@ const About = () => {
                   className="relative pl-12 md:pl-20"
                 >
                   {/* Dot */}
-                  <div className="absolute left-2 md:left-6 top-2 w-4 h-4 rounded-full bg-brand-yellow border-4 border-dark" />
+                  <div className="absolute left-2 md:left-6 top-2 w-4 h-4 rounded-full bg-brand-yellow border-4 border-white shadow" />
                   
                   {/* Content */}
                   <div className="card-glass rounded-2xl p-5">
                     <div className="flex flex-wrap items-center gap-3 mb-2">
                       <span className="text-brand-yellow font-bold">{item.year}</span>
-                      <span className="text-white font-semibold">{item.title}</span>
+                      <span className="text-ink font-semibold">{item.title}</span>
                     </div>
-                    <p className="text-zinc-400 text-sm mb-1">{item.subtitle}</p>
+                    <p className="text-zinc-600 text-sm mb-1">{item.subtitle}</p>
                     <p className="text-zinc-500 text-xs">{item.desc}</p>
                   </div>
                 </motion.div>
@@ -389,10 +397,10 @@ const About = () => {
               <ArrowRight className="w-5 h-5" />
               <span className="text-sm font-medium">Direction</span>
             </div>
-            <p className="text-xl text-white font-light">
+            <p className="text-xl text-ink font-light">
               From Cross-Border Operator
             </p>
-            <p className="text-xl text-white font-light">
+            <p className="text-xl text-ink font-light">
               to <span className="text-gradient font-bold">AI Transaction Infrastructure</span>.
             </p>
           </motion.div>

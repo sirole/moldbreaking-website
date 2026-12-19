@@ -135,30 +135,31 @@ html {
   border-radius: 9999px;
   font-weight: 500;
   transition: all 0.3s ease;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: rgba(255, 255, 255, 0.8);
+  background: #ffffff;
+  border: 1px solid rgba(23, 24, 28, 0.15);
+  color: rgba(23, 24, 28, 0.85);
 }
 
 .btn-glass-outline:hover {
-  border-color: rgba(255, 226, 37, 0.5);
-  color: #FFE225;
-  background: rgba(255, 226, 37, 0.05);
+  border-color: rgba(202, 138, 4, 0.6);
+  color: #B45309;
+  background: rgba(255, 226, 37, 0.12);
 }
 
 /* Card glass style */
 .card-glass {
   border-radius: 1.5rem;
   transition: all 0.5s ease;
-  background: rgba(17, 17, 17, 0.6);
+  background: #ffffff;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(23, 24, 28, 0.08);
+  box-shadow: 0 4px 24px rgba(23, 24, 28, 0.05);
 }
 
 .card-glass:hover {
-  border-color: rgba(255, 226, 37, 0.2);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 40px rgba(255, 226, 37, 0.1);
+  border-color: rgba(202, 138, 4, 0.35);
+  box-shadow: 0 20px 60px rgba(23, 24, 28, 0.1), 0 0 40px rgba(255, 226, 37, 0.15);
   transform: translateY(-4px);
 }
 
@@ -197,7 +198,7 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0a0a0a;
+  background: #E8EAEF;
 }
 
 ::-webkit-scrollbar-thumb {
