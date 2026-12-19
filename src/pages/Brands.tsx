@@ -102,6 +102,145 @@ const Brands = () => {
         </div>
       </section>
 
+      {/* Brand Collaborations */}
+      <section className="section-padding border-t border-black/5 bg-dark-light/30">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-14"
+          >
+            <span className="text-brand-yellow text-sm font-semibold tracking-widest">COLLABORATION</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-ink mt-2 mb-4">
+              コラボレーション
+            </h2>
+            <p className="text-zinc-600 max-w-2xl mx-auto">
+              ブランドとの共創で生まれる新しい商品・企画。<br />
+              UQIYOを軸に、暮らしを楽しむ提案を広げています。
+            </p>
+          </motion.div>
+
+          {/* 品牌合作 bonparme */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="card-glass rounded-[2rem] overflow-hidden grid lg:grid-cols-2 mb-8"
+          >
+            <div className="relative min-h-[260px] lg:min-h-[380px]">
+              <img
+                src="/imgs/collab/bonparme.jpg"
+                alt="bonparme ヘアケア ブランドコラボレーション"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-black/20" />
+            </div>
+            <div className="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+              <span className="px-3 py-1 rounded-full bg-brand-yellow/10 text-brand-yellow text-xs font-bold tracking-widest mb-5 w-fit">
+                BRAND COLLABORATION
+              </span>
+              <h3 className="text-3xl font-extrabold text-ink mb-2">bonparme</h3>
+              <p className="text-brand-yellow font-semibold text-sm mb-5">ボンパルム ／ ヘアケア</p>
+              <p className="text-zinc-600 text-sm sm:text-base leading-relaxed mb-6">
+                ライブの現場で磨いた「悩みに合わせた商品提案」を、ヘアケアブランド bonparme へ展開。
+                悩みを聞き、セットを提案し、使い方を実演する。ライブコマースで磨いた提案力が、
+                暮らしの中の美しさにつながります。
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {['シャンプー／トリートメント', 'モイスト', 'リペア'].map((tag) => (
+                  <span key={tag} className="px-3 py-1.5 rounded-lg bg-black/5 text-zinc-700 text-xs">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </motion.div>
+
+          {/* UQIYO ORIGINAL & COLLABO */}
+          <div className="grid lg:grid-cols-2 gap-8">
+            {/* UQIYO ORIGINAL */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="card-glass rounded-[2rem] overflow-hidden flex flex-col"
+            >
+              <div className="relative h-56 overflow-hidden bg-black">
+                <img
+                  src="/imgs/business/tomacho_product.jpg"
+                  alt="UQIYO ORIGINAL TOMACHO"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-yellow text-dark text-xs font-bold tracking-wider">
+                  UQIYO ORIGINAL
+                </span>
+              </div>
+              <div className="p-7 sm:p-8 flex-1 flex flex-col">
+                <h3 className="text-2xl font-extrabold text-ink mb-1">TOMACHO</h3>
+                <p className="text-brand-yellow font-semibold text-sm mb-4">トマチョ ／ 乳酸菌発酵トマトゼリー</p>
+                <p className="text-zinc-600 text-sm leading-relaxed mb-6">
+                  UQIYO がそばにいる暮らしの第一歩。長野県産トマト100%、特許取得の発酵技術で、
+                  毎日の腸活と栄養補給をおいしく続けられる1本をつくっています。
+                </p>
+                <a
+                  href="https://tomacho.jp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-auto inline-flex items-center gap-2 text-brand-yellow font-semibold text-sm hover:opacity-80 transition-opacity w-fit"
+                >
+                  TOMACHO 公式サイトへ
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </motion.div>
+
+            {/* UQIYO COLLABO */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+              className="card-glass rounded-[2rem] overflow-hidden flex flex-col"
+            >
+              <div className="relative h-56 overflow-hidden bg-white">
+                <div className="absolute inset-0 flex">
+                  <div className="w-1/2 h-full overflow-hidden">
+                    <img src="/imgs/collab/nekara.jpg" alt="NEKARA × UQIYO" className="w-full h-full object-cover object-top" />
+                  </div>
+                  <div className="w-1/2 h-full overflow-hidden border-l border-black/5">
+                    <img src="/imgs/collab/ollaup.jpg" alt="OLLA UP × UQIYO" className="w-full h-full object-cover object-top" />
+                  </div>
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+                <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-yellow text-dark text-xs font-bold tracking-wider">
+                  UQIYO COLLABO
+                </span>
+              </div>
+              <div className="p-7 sm:p-8 flex-1 flex flex-col">
+                <h3 className="text-2xl font-extrabold text-ink mb-1">NEKARA ／ OLLAUP</h3>
+                <p className="text-brand-yellow font-semibold text-sm mb-4">コラボレーション商品</p>
+                <p className="text-zinc-600 text-sm leading-relaxed mb-6">
+                  UQIYO とともにつくる、暮らしの新習慣。各ブランドとのコラボレーションで、
+                  一人ひとりの毎日に寄り添う商品を企画・展開していきます。
+                </p>
+                <div className="mt-auto flex flex-wrap gap-2">
+                  {['NEKARA', 'OLLAUP'].map((tag) => (
+                    <span key={tag} className="px-3 py-1.5 rounded-lg bg-black/5 text-zinc-700 text-xs">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       {/* Philosophy Sections */}
       <section className="section-padding border-t border-black/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

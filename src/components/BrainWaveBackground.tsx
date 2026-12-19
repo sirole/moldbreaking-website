@@ -57,6 +57,11 @@ const BrainWaveBackground = () => {
 
     let animationId: number;
 
+    // Batched connection drawing: bucket line segments by opacity so the
+    // whole network renders with a handful of strokes instead of thousands
+    // of per-segment state changes.
+    const alphaBuckets: string[][] = [];
+
     const animate = () => {
       // Clear with fade effect
       ctx.fillStyle = 'rgba(243, 244, 246, 0.25)';
@@ -94,20 +99,19 @@ const BrainWaveBackground = () => {
         particle.x = Math.max(0, Math.min(canvas.width, particle.x));
         particle.y = Math.max(0, Math.min(canvas.height, particle.y));
 
-        // Draw particle
+        // Draw particle (cheap glow: larger soft-alpha arc, no shadowBlur —
+        // shadowBlur forces expensive per-fill rasterization and janks the page)
         ctx.beginPath();
         ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
         ctx.fillStyle = particle.color;
         ctx.globalAlpha = particle.alpha;
         ctx.fill();
-
-        // Draw glow
-        ctx.shadowColor = particle.color;
-        ctx.shadowBlur = 10;
+        ctx.beginPath();
+        ctx.arc(particle.x, particle.y, particle.radius * 3, 0, Math.PI * 2);
+        ctx.globalAlpha = particle.alpha * 0.12;
         ctx.fill();
-        ctx.shadowBlur = 0;
 
-        // Draw connections
+        // Collect connections into opacity buckets
         for (let j = i + 1; j < particles.length; j++) {
           const other = particles[j];
           const dx2 = particle.x - other.x;
@@ -116,16 +120,30 @@ const BrainWaveBackground = () => {
 
           if (dist2 < connectionDistance) {
             const opacity = (1 - dist2 / connectionDistance) * 0.3;
-            ctx.beginPath();
-            ctx.moveTo(particle.x, particle.y);
-            ctx.lineTo(other.x, other.y);
-            ctx.strokeStyle = '#C7A100';
-            ctx.globalAlpha = opacity;
-            ctx.lineWidth = 0.5;
-            ctx.stroke();
+            const bucketIndex = Math.min(3, Math.floor(opacity / 0.075));
+            (alphaBuckets[bucketIndex] ??= []).push(
+              `${particle.x},${particle.y},${other.x},${other.y}`
+            );
           }
         }
       });
+
+      // Stroke all connection buckets: 4 paths total per frame
+      ctx.strokeStyle = '#C7A100';
+      ctx.lineWidth = 0.5;
+      for (let b = 0; b < alphaBuckets.length; b++) {
+        const segs = alphaBuckets[b];
+        if (!segs || segs.length === 0) continue;
+        ctx.globalAlpha = 0.075 * (b + 0.5);
+        ctx.beginPath();
+        for (const seg of segs) {
+          const [x1, y1, x2, y2] = seg.split(',');
+          ctx.moveTo(Number(x1), Number(y1));
+          ctx.lineTo(Number(x2), Number(y2));
+        }
+        ctx.stroke();
+        segs.length = 0;
+      }
 
       // Draw mouse glow
       const gradient = ctx.createRadialGradient(mouseX, mouseY, 0, mouseX, mouseY, 100);

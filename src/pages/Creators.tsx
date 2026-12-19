@@ -255,9 +255,9 @@ const Creators = () => {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-7xl sm:text-8xl lg:text-9xl font-bold text-gradient block"
               >
-                1500万
+                5,300万円
               </motion.span>
-              <p className="text-zinc-600 mt-4">単場成約突破</p>
+              <p className="text-zinc-600 mt-4">一回のライブ配信で達成</p>
             </div>
 
             {/* Divider */}
@@ -276,8 +276,8 @@ const Creators = () => {
                 </div>
               </div>
               <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl mx-auto">
-                単場 <span className="text-3xl font-bold text-brand-yellow">1 億円</span>、<br />
-                も夢ではない。
+                配信 <span className="text-3xl font-bold text-brand-yellow">30秒で110万円超</span>。<br />
+                その次の挑戦へ。
               </p>
             </motion.div>
           </motion.div>
