@@ -170,7 +170,7 @@ const Contact = () => {
                         value={formData.phone}
                         onChange={handleChange}
                         className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink placeholder-zinc-600 focus:outline-none focus:border-brand-yellow/50 transition-colors"
-                        placeholder="03-6384-5001"
+                        placeholder="03-6804-7500"
                       />
                     </div>
                   </div>
@@ -249,7 +249,9 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-zinc-500 text-sm mb-1">電話</p>
-                      <p className="text-ink">03-6384-5001</p>
+                      <p className="text-ink">
+                        <a href="tel:0368047500" className="hover:text-brand-yellow transition-colors">03-6804-7500</a>
+                      </p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">

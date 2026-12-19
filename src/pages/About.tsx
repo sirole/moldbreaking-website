@@ -10,9 +10,9 @@ const About = () => {
     { label: 'スタジオ', value: '〒340-0034 埼玉県草加市氷川町2127-13 ケイユ―ビル5階A' },
     { label: '電話', value: '03-6804-7500' },
     { label: '代表者', value: '代表取締役 原 朝未（上司のあさみ）' },
-    { label: 'エリート', value: '7名（2026年現在）' },
+    { label: 'エリート', value: '20名' },
     { label: '外部組織', value: '50名超え' },
-    { label: '事業内容', value: 'ライブコマース支援・自社ブランド（TOMACHO）・暮らしのAIパートナー（UQIYO／muniCARE）・海外事業' },
+    { label: '事業内容', value: 'ブランドグロース事業・クリエイターグロース事業・暮らしのAIパートナー（UQIYO）' },
   ];
 
   const evolution = [

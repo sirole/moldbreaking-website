@@ -8,21 +8,29 @@ const Brands = () => {
       title: '市場は、推測しない。',
       content: 'ライブの現場で、実売で確かめる。一つひとつの購入が、市場の答え。感覚ではなく、事実で判断する。',
       icon: Monitor,
+      image: '/imgs/brands/phil-1.svg',
+      badge: 'LIVE DATA / 実売検証',
     },
     {
       title: '美しさと、収益は両立できる。',
       content: '世界観を守りながら、転換率を設計する。クリエイティブは、飾りではない。ブランド価値を高めながら、売上をつくる。その両立こそ、私たちの役割。',
       icon: ShoppingBag,
+      image: '/imgs/brands/phil-2.svg',
+      badge: 'BRAND × CVR',
     },
     {
       title: '分断しない。',
       content: 'ライブ。EC。リテール。それぞれを別々に動かさない。一つの流れとして設計する。テストから拡張まで、一本の導線。',
       icon: Store,
+      image: '/imgs/brands/phil-3.svg',
+      badge: 'OMNICHANNEL',
     },
     {
       title: 'だから、速い。',
       content: 'やり直さない。遠回りしない。必要な判断を、必要なタイミングで。',
       icon: ArrowRight,
+      image: '/imgs/brands/phil-4.svg',
+      badge: 'SPEED & DECISION',
     },
   ];
 
@@ -272,12 +280,16 @@ const Brands = () => {
 
                 {/* Visual */}
                 <div className={index % 2 === 1 ? 'lg:order-1' : ''}>
-                  <div className="aspect-square rounded-3xl bg-gradient-to-br from-white/5 to-white/[0.02] border border-black/10 flex items-center justify-center relative overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-brand-yellow/5 to-transparent" />
-                    <item.icon className="w-24 h-24 text-brand-yellow/20 relative z-10" />
-                    {/* Decorative elements */}
-                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-brand-yellow/10" />
-                    <div className="absolute bottom-8 left-8 w-4 h-4 rounded-full bg-brand-gold/20" />
+                  <div className="group relative aspect-square rounded-3xl bg-white border border-black/10 shadow-sm hover:shadow-xl hover:border-brand-yellow/40 transition-all duration-500 overflow-hidden">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+                    />
+                    <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-sm text-brand-yellow text-[11px] font-bold tracking-widest">
+                      {item.badge}
+                    </div>
                   </div>
                 </div>
               </motion.div>
@@ -302,67 +314,70 @@ const Brands = () => {
             <p className="text-zinc-600">一つの流れとして設計する</p>
           </motion.div>
 
-          {/* 闭环图 */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="relative max-w-2xl mx-auto"
-          >
-            {/* 中心 */}
-            <div className="relative aspect-square">
-              {/* 外圈 */}
-              <div className="absolute inset-0 rounded-full border-2 border-dashed border-black/10" />
-              
-              {/* 三个主要节点 */}
+          {/* 3チャネル ビジュアル導線 */}
+          <div className="grid md:grid-cols-3 gap-6 lg:gap-8 relative">
+            {[
+              {
+                tag: '01 / LIVE',
+                title: 'ライブ',
+                desc: 'リアルタイムの実演と対話で、商品の価値を伝える。',
+                image: '/imgs/business/livewall_live.jpg',
+              },
+              {
+                tag: '02 / EC',
+                title: 'EC',
+                desc: 'TikTok Shop・モール・公式ECで、すぐに購入できる導線。',
+                image: '/imgs/business/tomacho_pack.jpg',
+              },
+              {
+                tag: '03 / RETAIL',
+                title: 'リテール',
+                desc: 'バラエティショップ・ドラッグストアなど、街の店頭へ。',
+                image: '/imgs/brands/retail-store.svg',
+              },
+            ].map((node, i) => (
               <motion.div
-                animate={{ rotate: 360 }}
-                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-0"
+                key={node.title}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: i * 0.12 }}
+                className="card-glass rounded-3xl overflow-hidden relative group hover:border-brand-yellow/40 hover:shadow-xl transition-all duration-300"
               >
-                {/* ライブ */}
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
-                  <div className="w-20 h-20 rounded-full bg-brand-yellow/20 border-2 border-brand-yellow flex items-center justify-center">
-                    <Monitor className="w-8 h-8 text-brand-yellow" />
-                  </div>
-                  <p className="text-center text-brand-yellow text-sm mt-2 font-medium">ライブ</p>
+                <div className="relative h-52 overflow-hidden bg-white">
+                  <img
+                    src={node.image}
+                    alt={node.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-yellow text-ink text-xs font-extrabold tracking-wider">
+                    {node.tag}
+                  </span>
                 </div>
-                
-                {/* EC */}
-                <div className="absolute bottom-8 left-0">
-                  <div className="w-20 h-20 rounded-full bg-brand-gold/20 border-2 border-brand-gold flex items-center justify-center">
-                    <ShoppingBag className="w-8 h-8 text-brand-gold" />
-                  </div>
-                  <p className="text-center text-brand-gold text-sm mt-2 font-medium">EC</p>
+                <div className="p-6">
+                  <h3 className="text-2xl font-bold text-ink mb-2">{node.title}</h3>
+                  <p className="text-zinc-600 text-sm leading-relaxed">{node.desc}</p>
                 </div>
-                
-                {/* リテール */}
-                <div className="absolute bottom-8 right-0">
-                  <div className="w-20 h-20 rounded-full bg-brand-amber/20 border-2 border-brand-amber flex items-center justify-center">
-                    <Store className="w-8 h-8 text-brand-amber" />
+                {i < 2 && (
+                  <div className="hidden md:flex absolute top-1/2 -right-6 lg:-right-7 z-20 w-10 h-10 rounded-full bg-brand-yellow border-4 border-[#F3F4F6] items-center justify-center shadow">
+                    <ArrowRight className="w-5 h-5 text-ink" />
                   </div>
-                  <p className="text-center text-brand-amber text-sm mt-2 font-medium">リテール</p>
-                </div>
+                )}
               </motion.div>
+            ))}
+          </div>
 
-              {/* 中心旋转箭头 */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <motion.div
-                  animate={{ rotate: -360 }}
-                  transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
-                >
-                  <RefreshCw className="w-16 h-16 text-brand-yellow/30" />
-                </motion.div>
-              </div>
-
-              {/* 中心文字 */}
-              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <div className="text-center">
-                  <p className="text-ink font-bold text-lg">統合</p>
-                  <p className="text-zinc-500 text-xs">インテグレーション</p>
-                </div>
-              </div>
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="mt-8 flex justify-center"
+          >
+            <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-brand-yellow/15 border border-brand-yellow/30 text-ink text-sm font-semibold">
+              <RefreshCw className="w-4 h-4 text-ink" />
+              店頭・ECの購入データを、次のライブ企画へ還元する一つの循環
             </div>
           </motion.div>
 

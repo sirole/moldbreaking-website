@@ -61,7 +61,7 @@ const Business = () => {
       title: '自社・コラボ商品',
       subtitle: 'TOMACHO（トマチョ）を起点に',
       desc: 'ライブで得た購買の知見を自社商品の企画に生かす。自社商品「TOMACHO」で販売手法を検証し、オンラインECとオフライン店頭の両方へ展開します。単品販売を軸に売上を拡大します。',
-      image: '/imgs/business/tomacho_openbox.jpg',
+      image: '/imgs/business/tomacho_cover.jpg',
       points: ['長野県産トマト100%・特許取得の発酵技術', 'TikTok LIVEで売れる提案を検証', 'モール・自社EC・店頭で販路を拡張'],
       externalLinks: [
         { label: 'TOMACHO 公式サイト', href: 'https://tomacho.jp/' },

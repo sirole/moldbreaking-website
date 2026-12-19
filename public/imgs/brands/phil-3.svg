@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FAFB"/>
+      <stop offset="1" stop-color="#FFFBEA"/>
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#17181C" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="640" rx="28" fill="url(#bg3)"/>
+  <circle cx="320" cy="290" r="220" fill="#FFE225" opacity="0.16"/>
+
+  <!-- Continuous road across all three channels -->
+  <path d="M40 456 L600 456" stroke="#E5E7EB" stroke-width="34" stroke-linecap="round"/>
+  <path d="M40 456 L600 456" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="14 12" stroke-linecap="round"/>
+
+  <!-- Card 1: LIVE -->
+  <g filter="url(#shadow3)">
+    <rect x="34" y="96" width="168" height="320" rx="26" fill="#FFFFFF"/>
+  </g>
+  <rect x="52" y="114" width="62" height="24" rx="12" fill="#EF4444"/>
+  <text x="83" y="131" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">LIVE</text>
+  <text x="184" y="132" font-size="12" font-weight="800" fill="#EAB308" text-anchor="end">01</text>
+
+  <!-- Phone with ring light -->
+  <circle cx="118" cy="236" r="64" fill="#FFE225" opacity="0.45"/>
+  <circle cx="118" cy="236" r="52" fill="none" stroke="#FFE225" stroke-width="8"/>
+  <rect x="88" y="178" width="60" height="116" rx="12" fill="#17181C"/>
+  <rect x="93" y="185" width="50" height="102" rx="8" fill="#FFF3C4"/>
+  <circle cx="118" cy="222" r="14" fill="#EA580C"/>
+  <circle cx="118" cy="225" r="10" fill="#FFEBD6"/>
+  <path d="M102 286 L104 242 Q105 236 118 236 Q131 236 132 242 L134 286 Z" fill="#17181C"/>
+  <rect x="99" y="296" width="38" height="12" rx="6" fill="#FFE225"/>
+
+  <text x="118" y="352" font-size="20" font-weight="800" fill="#17181C" text-anchor="middle">ライブ</text>
+  <text x="118" y="378" font-size="11" fill="#6B7280" text-anchor="middle">話題をつくり、試す</text>
+
+  <!-- Card 2: EC -->
+  <g filter="url(#shadow3)">
+    <rect x="236" y="96" width="168" height="320" rx="26" fill="#FFFFFF"/>
+  </g>
+  <rect x="254" y="114" width="52" height="24" rx="12" fill="#FFE225"/>
+  <text x="280" y="131" font-size="12" font-weight="800" fill="#17181C" text-anchor="middle">EC</text>
+  <text x="386" y="132" font-size="12" font-weight="800" fill="#EAB308" text-anchor="end">02</text>
+
+  <!-- Browser window -->
+  <rect x="254" y="164" width="132" height="138" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+  <rect x="254" y="164" width="132" height="24" rx="12" fill="#F3F4F6"/>
+  <circle cx="267" cy="176" r="3.5" fill="#EF4444"/>
+  <circle cx="279" cy="176" r="3.5" fill="#EAB308"/>
+  <circle cx="291" cy="176" r="3.5" fill="#22C55E"/>
+  <rect x="264" y="200" width="52" height="52" rx="8" fill="#FFE225"/>
+  <rect x="324" y="204" width="52" height="10" rx="5" fill="#17181C"/>
+  <rect x="324" y="222" width="40" height="8" rx="4" fill="#D1D5DB"/>
+  <rect x="324" y="240" width="44" height="18" rx="9" fill="#FFE225"/>
+  <rect x="264" y="264" width="112" height="12" rx="6" fill="#F3F4F6"/>
+  <rect x="264" y="282" width="80" height="8" rx="4" fill="#F3F4F6"/>
+  <!-- Cart badge -->
+  <circle cx="382" cy="166" r="20" fill="#17181C"/>
+  <path d="M374 161 h4 l3 10 h8 l3 -10 h-17" fill="none" stroke="#FFE225" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="320" y="352" font-size="20" font-weight="800" fill="#17181C" text-anchor="middle">EC</text>
+  <text x="320" y="378" font-size="11" fill="#6B7280" text-anchor="middle">モール・公式ECで買う</text>
+
+  <!-- Card 3: RETAIL -->
+  <g filter="url(#shadow3)">
+    <rect x="438" y="96" width="168" height="320" rx="26" fill="#FFFFFF"/>
+  </g>
+  <rect x="456" y="114" width="86" height="24" rx="12" fill="#17181C"/>
+  <text x="499" y="131" font-size="11" font-weight="800" fill="#FFE225" text-anchor="middle">店頭</text>
+  <text x="588" y="132" font-size="12" font-weight="800" fill="#EAB308" text-anchor="end">03</text>
+
+  <!-- Storefront -->
+  <rect x="458" y="196" width="128" height="108" rx="6" fill="#FFFBEB" stroke="#17181C" stroke-width="2.5"/>
+  <!-- Awning -->
+  <path d="M450 168 H594 L602 198 H442 Z" fill="#FFE225" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M474 168 L470 198 M498 168 L496 198 M522 168 L522 198 M546 168 L548 198 M570 168 L574 198" stroke="#17181C" stroke-width="2"/>
+  <rect x="470" y="214" width="66" height="44" rx="4" fill="#E0F2FE" stroke="#17181C" stroke-width="2"/>
+  <rect x="478" y="236" width="14" height="22" rx="2" fill="#F59E0B"/>
+  <rect x="496" y="228" width="14" height="30" rx="2" fill="#FFE225" stroke="#EAB308"/>
+  <rect x="514" y="234" width="14" height="24" rx="2" fill="#FB923C"/>
+  <rect x="546" y="214" width="28" height="90" rx="4" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <circle cx="568" cy="262" r="2.5" fill="#17181C"/>
+
+  <text x="522" y="352" font-size="20" font-weight="800" fill="#17181C" text-anchor="middle">リテール</text>
+  <text x="522" y="378" font-size="11" fill="#6B7280" text-anchor="middle">街の店舗で手に取る</text>
+
+  <!-- Flowing arrows connecting cards (top to top, unbroken) -->
+  <g stroke="#EAB308" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M202 246 H236"/>
+    <path d="M229 239 L237 246 L229 253"/>
+    <path d="M404 246 H438"/>
+    <path d="M431 239 L439 246 L431 253"/>
+  </g>
+
+  <!-- Packages on the shared road -->
+  <g filter="url(#shadow3)">
+    <rect x="112" y="430" width="40" height="36" rx="6" fill="#FFE225" stroke="#17181C" stroke-width="2"/>
+    <path d="M112 442 h40 M132 430 v36" stroke="#17181C" stroke-width="2"/>
+    <rect x="300" y="430" width="40" height="36" rx="6" fill="#FFE225" stroke="#17181C" stroke-width="2"/>
+    <path d="M300 442 h40 M320 430 v36" stroke="#17181C" stroke-width="2"/>
+    <rect x="488" y="430" width="40" height="36" rx="6" fill="#FFE225" stroke="#17181C" stroke-width="2"/>
+    <path d="M488 442 h40 M508 430 v36" stroke="#17181C" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom banner -->
+  <rect x="74" y="518" width="492" height="62" rx="31" fill="#17181C"/>
+  <path d="M106 549 h24 M123 542 l8 7 l-8 7" stroke="#FFE225" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="338" y="556" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">一つの流れとして設計する。<tspan fill="#FFE225">テストから拡張まで。</tspan></text>
+</svg>

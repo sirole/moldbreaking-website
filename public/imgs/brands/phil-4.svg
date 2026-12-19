@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FEF9C3"/>
+    </linearGradient>
+    <filter id="shadow4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#17181C" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="640" rx="28" fill="url(#bg4)"/>
+  <circle cx="480" cy="380" r="200" fill="#FFE225" opacity="0.2"/>
+
+  <!-- Slow detour path (faded gray, looping) -->
+  <path d="M70 124 C180 60 240 180 330 110 C420 40 460 190 560 128" fill="none" stroke="#D1D5DB" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 12"/>
+  <circle cx="330" cy="110" r="24" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="3"/>
+  <line x1="320" y1="100" x2="340" y2="120" stroke="#9CA3AF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="340" y1="100" x2="320" y2="120" stroke="#9CA3AF" stroke-width="3" stroke-linecap="round"/>
+  <rect x="68" y="162" width="166" height="28" rx="14" fill="#E5E7EB"/>
+  <text x="151" y="181" font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">やり直し・遠回りのルート</text>
+
+  <!-- Speed streaks -->
+  <line x1="64" y1="300" x2="160" y2="300" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+  <line x1="46" y1="352" x2="176" y2="352" stroke="#FFE225" stroke-width="8" stroke-linecap="round"/>
+  <line x1="70" y1="404" x2="164" y2="404" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Bold shortest-path golden track -->
+  <path d="M92 352 H534" stroke="#FFE225" stroke-width="30" stroke-linecap="round"/>
+  <path d="M92 352 H534" stroke="#EAB308" stroke-width="2" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <path d="M534 316 L586 352 L534 388 Z" fill="#FFE225" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Milestone 1 -->
+  <g filter="url(#shadow4)">
+    <rect x="110" y="228" width="124" height="96" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="136" cy="254" r="14" fill="#FFE225"/>
+  <text x="136" y="259" font-size="12" font-weight="800" fill="#17181C" text-anchor="middle">1</text>
+  <text x="158" y="259" font-size="15" font-weight="800" fill="#17181C">テスト</text>
+  <text x="126" y="296" font-size="11" fill="#6B7280">小さく試して</text>
+  <circle cx="172" cy="352" r="12" fill="#17181C" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Milestone 2 -->
+  <g filter="url(#shadow4)">
+    <rect x="258" y="228" width="124" height="96" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="284" cy="254" r="14" fill="#FFE225"/>
+  <text x="284" y="259" font-size="12" font-weight="800" fill="#17181C" text-anchor="middle">2</text>
+  <text x="306" y="259" font-size="15" font-weight="800" fill="#17181C">判断</text>
+  <text x="274" y="296" font-size="11" fill="#6B7280">数字で即決する</text>
+  <circle cx="320" cy="352" r="12" fill="#17181C" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Milestone 3 -->
+  <g filter="url(#shadow4)">
+    <rect x="406" y="228" width="124" height="96" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="432" cy="254" r="14" fill="#FFE225"/>
+  <text x="432" y="259" font-size="12" font-weight="800" fill="#17181C" text-anchor="middle">3</text>
+  <text x="454" y="259" font-size="15" font-weight="800" fill="#17181C">拡張</text>
+  <text x="422" y="296" font-size="11" fill="#6B7280">一気に広げる</text>
+  <circle cx="468" cy="352" r="12" fill="#17181C" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Speed badge below track -->
+  <g filter="url(#shadow4)">
+    <rect x="150" y="402" width="340" height="72" rx="36" fill="#17181C"/>
+  </g>
+  <path d="M196 418 L178 442 H194 L188 458 L208 434 H192 Z" fill="#FFE225"/>
+  <text x="336" y="445" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">必要な判断を、<tspan fill="#FFE225">必要なタイミングで</tspan></text>
+
+  <!-- Flag at goal -->
+  <line x1="566" y1="238" x2="566" y2="318" stroke="#17181C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M566 238 L616 254 L566 270 Z" fill="#17181C"/>
+  <text x="588" y="258" font-size="10" font-weight="800" fill="#FFE225" text-anchor="middle">GO</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#EEF0F4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#rbg)"/>
+  <circle cx="400" cy="230" r="170" fill="#FFE225" opacity="0.25"/>
+  <!-- Ground -->
+  <rect x="0" y="400" width="800" height="100" fill="#E5E7EB"/>
+  <rect x="120" y="402" width="560" height="10" fill="#D1D5DB"/>
+  <!-- Building -->
+  <rect x="190" y="120" width="420" height="282" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="4"/>
+  <!-- Roof sign -->
+  <rect x="250" y="76" width="300" height="52" rx="12" fill="#17181C"/>
+  <text x="400" y="110" font-size="26" font-weight="800" fill="#FFE225" text-anchor="middle" letter-spacing="3">RETAIL STORE</text>
+  <!-- Awning stripes -->
+  <path d="M174 132 H626 L642 196 H158 Z" fill="#FFE225" stroke="#17181C" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M230 132 L220 196 M290 132 L284 196 M350 132 L348 196 M410 132 L412 196 M470 132 L476 196 M530 132 L540 196 M590 132 L604 196" stroke="#17181C" stroke-width="3"/>
+  <!-- Windows -->
+  <rect x="222" y="222" width="170" height="150" rx="8" fill="#E0F2FE" stroke="#17181C" stroke-width="4"/>
+  <line x1="228" y1="316" x2="386" y2="316" stroke="#17181C" stroke-width="3"/>
+  <rect x="244" y="270" width="30" height="46" rx="4" fill="#F59E0B"/>
+  <rect x="284" y="258" width="34" height="58" rx="4" fill="#FFE225" stroke="#EAB308" stroke-width="2"/>
+  <rect x="330" y="276" width="30" height="40" rx="4" fill="#FB923C"/>
+  <rect x="250" y="326" width="42" height="52" rx="4" fill="#FB923C"/>
+  <rect x="306" y="332" width="44" height="46" rx="4" fill="#FFE225"/>
+  <!-- Door -->
+  <rect x="428" y="222" width="136" height="180" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="4"/>
+  <rect x="442" y="236" width="108" height="104" rx="4" fill="#E0F2FE"/>
+  <circle cx="544" cy="364" r="5" fill="#17181C"/>
+  <!-- Shopping bag accent -->
+  <circle cx="638" cy="354" r="52" fill="#FFE225" stroke="#17181C" stroke-width="4"/>
+  <rect x="614" y="340" width="48" height="44" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="3.5"/>
+  <path d="M626 340 v-8 a12 12 0 0 1 24 0 v8" fill="none" stroke="#17181C" stroke-width="3.5"/>
+</svg>
