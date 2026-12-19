@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Linkedin, Mail } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { useLang, pick } from '../i18n';
+import { nav, footer } from '../i18n/nav';
 
 // TikTok Icon Component
 const TikTokIcon = ({ className }: { className?: string }) => (
@@ -10,28 +12,30 @@ const TikTokIcon = ({ className }: { className?: string }) => (
 );
 
 const Footer = () => {
+  const { lang } = useLang();
   const footerLinks = {
     services: [
-      { name: 'BUSINESS', href: '/business' },
-      { name: 'BRANDS', href: '/brands' },
-      { name: 'CREATORS', href: '/creators' },
-      { name: 'VISION 2030', href: '/vision2030' },
+      { name: nav.business[lang], href: '/business' },
+      { name: nav.brands[lang], href: '/brands' },
+      { name: nav.creators[lang], href: '/creators' },
+      { name: nav.vision2030[lang], href: '/vision2030' },
     ],
     brands: [
       { name: 'LIVEWALL', href: 'https://livewall.jp/' },
       { name: 'TOMACHO', href: 'https://tomacho.jp/' },
       { name: 'UQIYO', href: 'https://uqiyo.ai/' },
+      { name: 'muniCARE', href: 'https://municare.ai/' },
     ],
     company: [
-      { name: 'NEWS', href: '/news' },
-      { name: 'ABOUT', href: '/about' },
-      { name: 'CAREER', href: '/careers' },
-      { name: 'お問い合せ', href: '/contact' },
+      { name: nav.news[lang], href: '/news' },
+      { name: nav.about[lang], href: '/about' },
+      { name: nav.careers[lang], href: '/careers' },
+      { name: nav.contact[lang], href: '/contact' },
     ],
     legal: [
-      { name: 'プライバシーポリシー', href: '/privacy-policy' },
-      { name: '利用規約', href: '/terms-of-service' },
-      { name: 'クッキーポリシー', href: '/cookie-policy' },
+      { name: pick(footer.privacy, lang), href: '/privacy-policy' },
+      { name: pick(footer.terms, lang), href: '/terms-of-service' },
+      { name: pick(footer.cookie, lang), href: '/cookie-policy' },
     ],
   };
 
@@ -56,10 +60,10 @@ const Footer = () => {
                 whileHover={{ scale: 1.05 }}
               >
                 <div className="w-10 h-10 rounded-xl flex items-center justify-center">
-                  <img 
-                    src="/MB_logo_yl.png" 
-                    alt="MoldBreaking" 
-                    className="w-full h-full object-contain"
+                  <img
+                    src="/MB_logo_yl_safe.png"
+                    alt="MoldBreaking"
+                    className="w-full h-full object-contain p-0.5"
                   />
                 </div>
                 <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-brand-yellow to-brand-gold blur-lg opacity-50 group-hover:opacity-80 transition-opacity" />
@@ -90,7 +94,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">サービス</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">{pick(footer.services, lang)}</h3>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.name}>
@@ -108,7 +112,7 @@ const Footer = () => {
 
           {/* Brands */}
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">ブランド・サービス</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">{pick(footer.brands, lang)}</h3>
             <ul className="space-y-3">
               {footerLinks.brands.map((link) => (
                 <li key={link.name}>
@@ -128,7 +132,7 @@ const Footer = () => {
 
           {/* Company */}
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">会社</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">{pick(footer.company, lang)}</h3>
             <ul className="space-y-3">
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
@@ -146,7 +150,7 @@ const Footer = () => {
 
           {/* Legal */}
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">法的情報</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">{pick(footer.legal, lang)}</h3>
             <ul className="space-y-3">
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
@@ -168,6 +172,7 @@ const Footer = () => {
           <p className="text-zinc-600 text-sm">
             COPYRIGHT (©) 2014-2026 MoldBreaking ALL RIGHTS RESERVED.
           </p>
+          <p className="text-zinc-500 text-xs">{pick(footer.copyright, lang)}</p>
           <motion.p 
             className="text-zinc-600 text-sm flex items-center gap-2"
             whileHover={{ color: '#FFE225' }}

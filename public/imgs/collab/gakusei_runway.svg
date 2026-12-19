@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <linearGradient id="grbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/>
+      <stop offset="1" stop-color="#F3F4F6"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE225" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE225" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grshadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#17181C" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="640" fill="url(#grbg)"/>
+  <circle cx="450" cy="300" r="220" fill="#FFE225" opacity="0.16"/>
+
+  <!-- Spotlight beams -->
+  <path d="M150 40 L260 420 L60 420 Z" fill="url(#beam)"/>
+  <path d="M750 40 L840 420 L640 420 Z" fill="url(#beam)"/>
+
+  <!-- Backdrop arch -->
+  <path d="M250 470 L250 210 A200 200 0 0 1 650 210 L650 470 Z" fill="#FFF7D6" stroke="#EAB308" stroke-width="2.5" opacity="0.9"/>
+
+  <!-- Logo text -->
+  <text x="450" y="152" font-size="46" font-weight="800" fill="#17181C" text-anchor="middle" letter-spacing="4">GAKUSEI RUNWAY</text>
+  <text x="450" y="184" font-size="15" font-weight="600" fill="#B45309" text-anchor="middle" letter-spacing="8">学生ランウェイ ／ 出展</text>
+
+  <!-- Runway floor -->
+  <path d="M390 470 L510 470 L600 620 L300 620 Z" fill="#E5E7EB"/>
+  <path d="M442 470 L458 470 L470 620 L430 620 Z" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M330 556 L570 556" stroke="#FFFFFF" stroke-width="5" opacity="0.6"/>
+
+  <!-- Left model -->
+  <g filter="url(#grshadow)">
+    <ellipse cx="380" cy="470" rx="34" ry="7" fill="#17181C" opacity="0.10"/>
+    <circle cx="380" cy="300" r="15" fill="#FFEBD6"/>
+    <path d="M365 296 Q380 276 395 296 L392 290 Q380 282 368 290 Z" fill="#EA580C"/>
+    <path d="M363 322 L397 322 L404 420 L356 420 Z" fill="#17181C"/>
+    <path d="M366 330 L380 352 L394 330" fill="none" stroke="#FFE225" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="380" y1="352" x2="380" y2="410" stroke="#FFE225" stroke-width="3"/>
+    <line x1="372" y1="420" x2="372" y2="464" stroke="#17181C" stroke-width="7" stroke-linecap="round"/>
+    <line x1="388" y1="420" x2="388" y2="464" stroke="#17181C" stroke-width="7" stroke-linecap="round"/>
+    <line x1="363" y1="330" x2="348" y2="384" stroke="#17181C" stroke-width="6" stroke-linecap="round"/>
+    <line x1="397" y1="330" x2="412" y2="384" stroke="#17181C" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right model -->
+  <g filter="url(#grshadow)">
+    <ellipse cx="520" cy="470" rx="34" ry="7" fill="#17181C" opacity="0.10"/>
+    <circle cx="520" cy="300" r="15" fill="#FFEBD6"/>
+    <path d="M505 296 Q520 276 535 296 L532 290 Q520 282 508 290 Z" fill="#B45309"/>
+    <path d="M503 322 L537 322 L544 420 L496 420 Z" fill="#EAB308"/>
+    <path d="M506 330 L520 352 L534 330" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="520" y1="352" x2="520" y2="410" stroke="#17181C" stroke-width="3"/>
+    <line x1="512" y1="420" x2="512" y2="464" stroke="#17181C" stroke-width="7" stroke-linecap="round"/>
+    <line x1="528" y1="420" x2="528" y2="464" stroke="#17181C" stroke-width="7" stroke-linecap="round"/>
+    <line x1="503" y1="330" x2="488" y2="384" stroke="#EAB308" stroke-width="6" stroke-linecap="round"/>
+    <line x1="537" y1="330" x2="552" y2="384" stroke="#EAB308" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Flash sparkles -->
+  <g fill="#FFE225" stroke="#EAB308" stroke-width="1.5">
+    <path d="M150 470 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z"/>
+    <path d="M760 440 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+    <path d="M640 520 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+  </g>
+
+  <!-- Bottom banner -->
+  <rect x="140" y="556" width="620" height="52" rx="26" fill="#17181C"/>
+  <circle cx="176" cy="582" r="6" fill="#FFE225"/>
+  <text x="460" y="588" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">ライブコマースの現場から、ランウェイの舞台へ</text>
+</svg>

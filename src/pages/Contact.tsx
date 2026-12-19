@@ -2,8 +2,12 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Mail, Phone, MapPin, Check } from 'lucide-react';
 import { FloatingCircle, FloatingSquare, FloatingRing, DecoLine } from '../components/GeometricShapes';
+import { useLang, pick } from '../i18n';
+import { pages } from '../i18n/pages';
 
 const Contact = () => {
+  const { lang } = useLang();
+  const c = pages.contact;
   const [formData, setFormData] = useState({
     name: '',
     company: '',
@@ -15,11 +19,11 @@ const Contact = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const inquiryTypes = [
-    { value: 'brand', label: 'ブランド支援について' },
-    { value: 'creator', label: 'クリエイター支援について' },
-    { value: 'ai', label: 'AI基盤導入について' },
-    { value: 'career', label: '採用について' },
-    { value: 'other', label: 'その他' },
+    { value: 'brand', label: pick(c.types.brand, lang) },
+    { value: 'creator', label: pick(c.types.creator, lang) },
+    { value: 'ai', label: pick(c.types.ai, lang) },
+    { value: 'career', label: pick(c.types.career, lang) },
+    { value: 'other', label: pick(c.types.other, lang) },
   ];
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -77,10 +81,10 @@ const Contact = () => {
             className="text-center"
           >
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mb-6">
-              <span className="text-gradient">最短ルート</span>の相談から。
+              <span className="text-gradient">{pick(c.title1, lang)}</span>{pick(c.title2, lang)}
             </h1>
             <p className="text-zinc-600 text-lg leading-relaxed max-w-2xl mx-auto">
-              課題をヒアリングし、最短距離で成果へつなぐ提案をします。
+              {pick(c.lead, lang)}
             </p>
           </motion.div>
         </div>
@@ -118,7 +122,7 @@ const Contact = () => {
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div>
                       <label className="block text-zinc-600 text-sm mb-2">
-                        お名前 <span className="text-brand-yellow">*</span>
+                        {pick(c.name, lang)} <span className="text-brand-yellow">*</span>
                       </label>
                       <input
                         type="text"
@@ -132,7 +136,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <label className="block text-zinc-600 text-sm mb-2">
-                        会社名
+                        {pick(c.company, lang)}
                       </label>
                       <input
                         type="text"
@@ -148,7 +152,7 @@ const Contact = () => {
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div>
                       <label className="block text-zinc-600 text-sm mb-2">
-                        メールアドレス <span className="text-brand-yellow">*</span>
+                        {pick(c.email, lang)} <span className="text-brand-yellow">*</span>
                       </label>
                       <input
                         type="email"
@@ -162,7 +166,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <label className="block text-zinc-600 text-sm mb-2">
-                        電話番号
+                        {pick(c.phone, lang)}
                       </label>
                       <input
                         type="tel"
@@ -177,7 +181,7 @@ const Contact = () => {
 
                   <div>
                     <label className="block text-zinc-600 text-sm mb-2">
-                      お問い合わせ種別 <span className="text-brand-yellow">*</span>
+                      {pick(c.type, lang)} <span className="text-brand-yellow">*</span>
                     </label>
                     <select
                       name="inquiryType"
@@ -186,7 +190,7 @@ const Contact = () => {
                       required
                       className="w-full px-4 py-3 rounded-xl bg-dark-light border border-black/10 text-ink focus:outline-none focus:border-brand-yellow/50 transition-colors appearance-none cursor-pointer"
                     >
-                      <option value="" className="bg-dark-light">選択してください</option>
+                      <option value="" className="bg-dark-light">{pick(c.typeSelect, lang)}</option>
                       {inquiryTypes.map((type) => (
                         <option key={type.value} value={type.value} className="bg-dark-light">
                           {type.label}
@@ -197,7 +201,7 @@ const Contact = () => {
 
                   <div>
                     <label className="block text-zinc-600 text-sm mb-2">
-                      お問い合わせ内容 <span className="text-brand-yellow">*</span>
+                      {pick(c.message, lang)} <span className="text-brand-yellow">*</span>
                     </label>
                     <textarea
                       name="message"
@@ -215,7 +219,7 @@ const Contact = () => {
                     className="w-full btn-glass-primary flex items-center justify-center gap-2 py-4"
                   >
                     <Send className="w-5 h-5" />
-                    送信する
+                    {pick(c.submit, lang)}
                   </button>
                 </form>
               )}
@@ -231,7 +235,7 @@ const Contact = () => {
             >
               <div>
                 <h3 className="text-ink font-semibold mb-6">
-                  お問い合わせ先
+                  {pick(c.infoTitle, lang)}
                 </h3>
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
@@ -239,7 +243,7 @@ const Contact = () => {
                       <Mail className="w-5 h-5 text-brand-yellow" />
                     </div>
                     <div>
-                      <p className="text-zinc-500 text-sm mb-1">メール</p>
+                      <p className="text-zinc-500 text-sm mb-1">{pick(c.mail, lang)}</p>
                       <p className="text-ink">hey@moldbreaking.com</p>
                     </div>
                   </div>
@@ -248,7 +252,7 @@ const Contact = () => {
                       <Phone className="w-5 h-5 text-brand-yellow" />
                     </div>
                     <div>
-                      <p className="text-zinc-500 text-sm mb-1">電話</p>
+                      <p className="text-zinc-500 text-sm mb-1">{pick(c.tel, lang)}</p>
                       <p className="text-ink">
                         <a href="tel:0368047500" className="hover:text-brand-yellow transition-colors">03-6804-7500</a>
                       </p>
@@ -259,7 +263,7 @@ const Contact = () => {
                       <MapPin className="w-5 h-5 text-brand-yellow" />
                     </div>
                     <div>
-                      <p className="text-zinc-500 text-sm mb-1">所在地</p>
+                      <p className="text-zinc-500 text-sm mb-1">{pick(c.address, lang)}</p>
                       <p className="text-ink">〒150-0046</p>
                       <p className="text-ink">東京都渋谷区松濤２丁目１５−１３ X-BASE SHIBUYA 102</p>
                     </div>
@@ -269,11 +273,10 @@ const Contact = () => {
 
               <div className="p-6 rounded-2xl card-glass">
                 <h4 className="text-ink font-semibold mb-4">
-                  対応時間について
+                  {pick(c.hoursTitle, lang)}
                 </h4>
                 <p className="text-zinc-600 text-sm leading-relaxed">
-                  お問い合わせいただいた順に、通常3営業日以内にご返信いたします。
-                  混雑状況により、お時間をいただく場合がございますことをご了承ください。
+                  {pick(c.hoursBody, lang)}
                 </p>
               </div>
             </motion.div>

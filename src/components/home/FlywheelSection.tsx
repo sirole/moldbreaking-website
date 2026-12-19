@@ -1,16 +1,23 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Play, Package, MessageCircle, Repeat } from 'lucide-react';
+import { useLang, pick } from '../../i18n';
+import { home } from '../../i18n/home';
 
 const FlywheelSection = () => {
+  const { lang } = useLang();
+  const f = home.flywheel;
   const steps = [
     {
       num: '01',
       tag: 'TikTok Shop',
       title: 'TikTok LIVE',
-      lead: '悩みと購買を捉える',
-      desc: '商品への質問から実際の購買までを、一つの配信で検証する。',
-      points: ['実演と対話で関心を集める', '購入理由・質問をリアルタイムに把握'],
+      lead: pick({ ja: '悩みと購買を捉える', en: 'Capture needs and purchases', zh: '捕捉需求与购买', ko: '고민과 구매를 포착' }, lang),
+      desc: pick({ ja: '商品への質問から実際の購買までを、一つの配信で検証する。', en: 'Validate everything from product questions to actual purchases in a single broadcast.', zh: '在一个直播间内验证从商品咨询到实际购买的完整链路。', ko: '상품 질문부터 실제 구매까지를 하나의 방송으로 검증합니다.' }, lang),
+      points: [
+        pick({ ja: '実演と対話で関心を集める', en: 'Build interest through demos and dialogue', zh: '以实景演示与互动吸引关注', ko: '시연과 대화로 관심을 모으기' }, lang),
+        pick({ ja: '購入理由・質問をリアルタイムに把握', en: 'Grasp purchase reasons and questions in real time', zh: '实时掌握购买理由与提问', ko: '구매 이유·질문을 실시간 파악' }, lang),
+      ],
       icon: Play,
       image: '/imgs/business/livewall_live.jpg',
       accent: 'bg-cyan-400/15 text-cyan-300',
@@ -19,9 +26,12 @@ const FlywheelSection = () => {
       num: '02',
       tag: 'Product Validation',
       title: 'SPRX',
-      lead: '商品と売り方を磨く',
-      desc: '5時間のライブ配信で GMV 5,500万円。商品・セット・訴求を磨き上げる。',
-      points: ['悩みを聞き、セットを提案', '使い方を実演し、別ブランドでも検証'],
+      lead: pick({ ja: '商品と売り方を磨く', en: 'Refine the product and the pitch', zh: '打磨商品与卖法', ko: '상품과 판매법을 다듬기' }, lang),
+      desc: pick({ ja: '5時間のライブ配信で GMV 5,500万円。商品・セット・訴求を磨き上げる。', en: '¥55M GMV in a 5-hour live broadcast. Refining products, sets, and appeals.', zh: '5 小时直播 GMV 5,500 万日元。不断打磨商品、套装与卖点。', ko: '5시간 라이브 방송 GMV 5,500만 엔. 상품·세트·어필을 갈고닦습니다.' }, lang),
+      points: [
+        pick({ ja: '悩みを聞き、セットを提案', en: 'Listen to concerns and propose sets', zh: '倾听需求，提案套装', ko: '고민을 듣고 세트를 제안' }, lang),
+        pick({ ja: '使い方を実演し、別ブランドでも検証', en: 'Demo usage and validate with other brands too', zh: '演示用法，并跨品牌验证', ko: '사용법을 시연하고 다른 브랜드에서도 검증' }, lang),
+      ],
       icon: Package,
       image: '/imgs/business/spx_live.jpg',
       accent: 'bg-pink-400/15 text-pink-300',
@@ -30,9 +40,12 @@ const FlywheelSection = () => {
       num: '03',
       tag: 'Life AI Partner',
       title: 'UQIYO',
-      lead: '一人ひとりの継続を支える',
-      desc: '暮らしのAIパートナー UQIYO が、購入後の継続と暮らしをそばで支える。',
-      points: ['購入後の体験と習慣づけを支援', 'muniCARE・自社商品・機器へ展開'],
+      lead: pick({ ja: '一人ひとりの継続を支える', en: 'Support each person’s continuity', zh: '支持每个人的持续坚持', ko: '개개인의 지속을 지원' }, lang),
+      desc: pick({ ja: '暮らしのAIパートナー UQIYO が、購入後の継続と暮らしをそばで支える。', en: 'UQIYO, your AI partner for everyday life, supports continuity and daily life after purchase.', zh: '生活 AI 伙伴 UQIYO 在身边支持购后的持续使用与日常生活。', ko: '일상의 AI 파트너 UQIYO가 구매 후의 지속과 일상을 곁에서 지원합니다.' }, lang),
+      points: [
+        pick({ ja: '購入後の体験と習慣づけを支援', en: 'Support post-purchase experience and habit-building', zh: '支持购后体验与习惯养成', ko: '구매 후 경험과 습관화 지원' }, lang),
+        pick({ ja: 'muniCARE・自社商品・機器へ展開', en: 'Expanding to muniCARE, own products, and devices', zh: '向 muniCARE、自有商品与设备拓展', ko: 'muniCARE·자사 상품·기기로 확대' }, lang),
+      ],
       icon: MessageCircle,
       image: '/imgs/business/uqiyo_bust.jpg',
       accent: 'bg-brand-yellow/15 text-brand-yellow',
@@ -50,14 +63,13 @@ const FlywheelSection = () => {
           className="text-center mb-14"
         >
           <span className="inline-block px-4 py-1.5 rounded-full bg-brand-yellow/10 text-brand-yellow text-sm font-medium mb-6 border border-brand-yellow/20">
-            The Flywheel
+            {pick(f.tag, lang)}
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink mb-4">
-            商品企画と販売実証を、<span className="text-gradient">ひとつの現場</span>で回す
+            {pick(f.title1, lang)}<span className="text-gradient">{pick(f.title2, lang)}</span>{pick(f.title3, lang)}
           </h2>
           <p className="text-zinc-600 text-base sm:text-lg max-w-2xl mx-auto">
-            ライブの現場で得た購買の知見を、商品企画と購入後の支援へ。
-            この回路が、MoldBreakingの成長の原点です。
+            {pick(f.lead, lang)}
           </p>
         </motion.div>
 
@@ -126,14 +138,14 @@ const FlywheelSection = () => {
           <div className="flex items-center gap-3 text-center md:text-left">
             <Repeat className="w-5 h-5 text-ink shrink-0 hidden md:block" />
             <p className="text-ink font-bold text-base sm:text-lg">
-              購買理由を商品企画に生かし、購入後の支援にも広げる。
+              {pick(f.bar, lang)}
             </p>
           </div>
           <Link
             to="/business"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-ink text-white text-sm font-semibold hover:opacity-90 transition-opacity shrink-0"
           >
-            事業の詳細へ
+            {pick(f.cta, lang)}
             <ArrowRight className="w-4 h-4 text-brand-yellow" />
           </Link>
         </motion.div>

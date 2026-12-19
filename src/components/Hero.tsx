@@ -2,8 +2,12 @@ import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import { useLang, pick } from '../i18n';
+import { home } from '../i18n/home';
 
 const Hero = () => {
+  const { lang } = useLang();
+  const t = home.hero;
   const containerRef = useRef<HTMLDivElement>(null);
   const [mousePosition, setMousePosition] = useState({ x: 0.5, y: 0.5 });
 
@@ -89,7 +93,7 @@ const Hero = () => {
             >
               <Sparkles className="w-4 h-4 text-brand-yellow" />
               <span className="text-brand-yellow text-sm font-semibold tracking-wide">
-                An Emotional Tech Company
+                {pick(t.kicker, lang)}
               </span>
             </motion.div>
 
@@ -99,12 +103,23 @@ const Hero = () => {
               transition={{ duration: 0.7, delay: 0.3 }}
               className="text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-bold text-ink leading-[1.18] tracking-tight mb-8"
             >
-              TikTokで磨いた
-              <br />
-              知見を、
-              <span className="text-gradient text-glow">UQIYO</span>で
-              <br className="hidden sm:block" />
-              暮らしへ。
+              {lang === 'ja' ? (
+                <>
+                  TikTokで磨いた
+                  <br />
+                  知見を、
+                  <span className="text-gradient text-glow">UQIYO</span>で
+                  <br className="hidden sm:block" />
+                  暮らしへ。
+                </>
+              ) : (
+                <>
+                  {pick(t.title1, lang)}
+                  <br />
+                  <span className="text-gradient text-glow">UQIYO</span>{lang === 'ko' ? '' : ' '}
+                  {pick(t.title2, lang)}
+                </>
+              )}
             </motion.h1>
 
             <motion.p
@@ -113,7 +128,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-lg sm:text-xl text-ink font-semibold mb-4"
             >
-              商品企画と販売実証を、ひとつの現場で回す。
+              {pick({ ja: '商品企画と販売実証を、ひとつの現場で回す。', en: 'Product planning and sales validation in one place.', zh: '商品企划与销售实证在同一个现场运转。', ko: '상품 기획과 판매 검증을 하나의 현장에서 돌립니다.' }, lang)}
             </motion.p>
 
             <motion.p
@@ -122,10 +137,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.62 }}
               className="text-zinc-600 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0 mb-10"
             >
-              TikTok LIVEで悩みと購買を捉え、商品と売り方を磨き、
-              その知見を暮らしのAIパートナー「UQIYO」へ。
-              購入理由を商品企画に生かし、購入後の支援にも広げることで、
-              2030年の新しい暮らしをつくります。
+              {pick(t.lead, lang)}
             </motion.p>
 
             <motion.div
@@ -138,7 +150,7 @@ const Hero = () => {
                 to="/business"
                 className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-brand-yellow to-brand-gold text-ink font-bold hover:opacity-95 transition-all shadow-glow"
               >
-                <span>事業を見る</span>
+                <span>{pick(t.businessBtn, lang)}</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
@@ -157,9 +169,9 @@ const Hero = () => {
               className="mt-12 grid grid-cols-3 gap-4 sm:gap-6 max-w-lg mx-auto lg:mx-0 text-center lg:text-left"
             >
               {[
-                { value: '2.3億円超', label: '2026.10 月間GMV' },
-                { value: '5,500万円', label: 'SPRX 5時間GMV' },
-                { value: '100+', label: 'ブランドタイアップ' },
+                { value: lang === 'en' ? '¥230M+' : lang === 'zh' ? '超2.3亿日元' : lang === 'ko' ? '2.3억 엔+' : '2.3億円超', label: pick(t.stats.gmv, lang) },
+                { value: lang === 'en' ? '¥55M' : lang === 'zh' ? '5,500万日元' : lang === 'ko' ? '5,500만 엔' : '5,500万円', label: pick(t.stats.spx, lang) },
+                { value: '100+', label: pick(t.stats.brands, lang) },
               ].map((stat) => (
                 <div key={stat.label} className="border-l-2 border-brand-yellow/30 pl-3 text-left">
                   <div className="text-xl sm:text-2xl font-bold text-ink">{stat.value}</div>

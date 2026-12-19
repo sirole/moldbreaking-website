@@ -7,8 +7,12 @@ import GrowthLoopSection from '../components/home/GrowthLoopSection';
 import RoadmapPreview from '../components/home/RoadmapPreview';
 import Values from '../components/Values';
 import PartnersSection from '../components/PartnersSection';
+import { useLang, pick } from '../i18n';
+import { home } from '../i18n/home';
 
 const Home = () => {
+  const { lang } = useLang();
+  const c = home.cta;
   return (
     <main className="bg-dark">
       <Hero />
@@ -27,25 +31,24 @@ const Home = () => {
             NEWS
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-6">
-            TikTokの現場から、<span className="text-gradient">暮らしの未来</span>をつくる仲間を求めています。
+            {pick(c.title1, lang)}<span className="text-gradient">{pick(c.title2, lang)}</span>{pick(c.title3, lang)}
           </h2>
           <p className="text-zinc-600 text-base sm:text-lg max-w-2xl mx-auto mb-10">
-            ブランドのご相談、ライブコマースのご依頼、クリエイターとしてのご参加まで。
-            まずはお気軽にお問い合わせください。
+            {pick(c.lead, lang)}
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               to="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-brand-yellow to-brand-gold text-ink font-bold hover:opacity-90 transition-opacity"
             >
-              お問い合せ
+              {pick(c.contact, lang)}
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               to="/news"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl border border-black/15 text-ink font-semibold hover:border-brand-yellow/40 hover:text-brand-yellow transition-colors"
             >
-              ニュース一覧へ
+              {pick(c.newsList, lang)}
             </Link>
           </div>
         </div>

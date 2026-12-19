@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight, Target, TrendingUp, Heart, X, Mail } from 'lucide-react';
 import { FloatingCircle, FloatingSquare, FloatingRing, DecoLine } from '../components/GeometricShapes';
+import { useLang, pick } from '../i18n';
+import { pages } from '../i18n/pages';
 
 interface JobDetail {
   id: string;
@@ -236,6 +238,8 @@ const jobData: JobDetail[] = [
 ];
 
 const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => {
+  const { lang } = useLang();
+  const c = pages.careers;
   return (
     <motion.div
       initial={{ opacity: 0 }}
@@ -272,13 +276,13 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Overview */}
           <div className="mb-8 p-5 rounded-2xl bg-white/[0.03] border border-black/5">
-            <h3 className="text-sm font-semibold text-brand-yellow mb-3">ポジション概要</h3>
+            <h3 className="text-sm font-semibold text-brand-yellow mb-3">{pick(c.modalOverview, lang)}</h3>
             <p className="text-zinc-600 text-sm leading-relaxed whitespace-pre-line">{job.overview}</p>
           </div>
 
           {/* Responsibilities */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-ink mb-4">具体的な業務内容</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">{pick(c.modalResponsibilities, lang)}</h3>
             <ul className="space-y-2">
               {job.responsibilities.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
@@ -291,13 +295,13 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Appeal */}
           <div className="mb-8 p-5 rounded-2xl bg-brand-yellow/5 border border-brand-yellow/20">
-            <h3 className="text-sm font-semibold text-brand-yellow mb-3">このポジションの魅力</h3>
+            <h3 className="text-sm font-semibold text-brand-yellow mb-3">{pick(c.modalAppeal, lang)}</h3>
             <p className="text-zinc-700 text-sm leading-relaxed">{job.appeal}</p>
           </div>
 
           {/* Ideal Person */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-ink mb-4">求める人物像</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">{pick(c.modalIdeal, lang)}</h3>
             <div className="flex flex-wrap gap-2">
               {job.idealPerson.map((item, i) => (
                 <span key={i} className="px-3 py-2 rounded-xl bg-black/5 text-zinc-700 text-sm border border-black/10">
@@ -309,7 +313,7 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Required Skills */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-ink mb-4">必須スキル・経験</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">{pick(c.modalRequired, lang)}</h3>
             <ul className="space-y-2">
               {job.requiredSkills.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
@@ -322,7 +326,7 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 
           {/* Welcome Skills */}
           <div className="mb-8">
-            <h3 className="text-lg font-bold text-ink mb-4">歓迎スキル・経験</h3>
+            <h3 className="text-lg font-bold text-ink mb-4">{pick(c.modalWelcome, lang)}</h3>
             <ul className="space-y-2">
               {job.welcomeSkills.map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
@@ -336,11 +340,11 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
           {/* Employment & Salary */}
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
             <div className="p-5 rounded-2xl bg-white/[0.03] border border-black/5">
-              <h3 className="text-sm font-semibold text-zinc-500 mb-2">雇用形態</h3>
+              <h3 className="text-sm font-semibold text-zinc-500 mb-2">{pick(c.modalEmployment, lang)}</h3>
               <p className="text-zinc-700 text-sm whitespace-pre-line">{job.employmentType}</p>
             </div>
             <div className="p-5 rounded-2xl bg-white/[0.03] border border-black/5">
-              <h3 className="text-sm font-semibold text-zinc-500 mb-2">報酬</h3>
+              <h3 className="text-sm font-semibold text-zinc-500 mb-2">{pick(c.modalSalary, lang)}</h3>
               <p className="text-zinc-700 text-sm whitespace-pre-line">{job.salary}</p>
             </div>
           </div>
@@ -353,10 +357,10 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
               className="inline-flex items-center justify-center gap-2 btn-glass-primary px-8 py-4 text-base"
             >
               <Mail className="w-5 h-5" />
-              このポジションに応募する
+              {pick(c.applyBtn, lang)}
             </a>
             <p className="text-zinc-500 text-xs mt-3">
-              メールを送信して応募してください
+              {pick(c.applyHint, lang)}
             </p>
           </div>
         </div>
@@ -368,48 +372,50 @@ const JobPopup = ({ job, onClose }: { job: JobDetail; onClose: () => void }) => 
 // Updated 2026-05-19: Added Brand Growth Lead position, reordered job listings
 const Careers = () => {
   const [selectedJob, setSelectedJob] = useState<JobDetail | null>(null);
+  const { lang } = useLang();
+  const c = pages.careers;
 
   const values = [
-    { title: 'Data-Driven', description: '感覚ではなく、データで意思決定する' },
-    { title: 'Direct-Conversion', description: '成約までの距離を削ることが正義' },
-    { title: 'Global-Scale', description: '日本で磨き、世界へ展開する' },
-    { title: 'WOW Experience', description: '心が動く体験が、すべての起点' },
+    { title: 'Data-Driven', description: pick({ ja: '感覚ではなく、データで意思決定する', en: 'Decide with data, not gut feel', zh: '不靠感觉，用数据做决策', ko: '감각이 아니라 데이터로 의사결정' }, lang) },
+    { title: 'Direct-Conversion', description: pick({ ja: '成約までの距離を削ることが正義', en: 'Cutting the distance to conversion is justice', zh: '缩短与成交的距离即正义', ko: '성약까지의 거리를 줄이는 것이 정의' }, lang) },
+    { title: 'Global-Scale', description: pick({ ja: '日本で磨き、世界へ展開する', en: 'Refined in Japan, deployed to the world', zh: '在日本磨砺，向世界展开', ko: '일본에서 다듬고, 세계로 전개' }, lang) },
+    { title: 'WOW Experience', description: pick({ ja: '心が動く体験が、すべての起点', en: 'Heart-moving experiences are the origin of everything', zh: '打动人心的体验是一切的起点', ko: '마음이 움직이는 경험이 모든 것의 출발점' }, lang) },
   ];
 
   const promises = [
     {
-      title: 'ミニCEO体験',
-      description: 'PLを持ち、意思決定は速く、結果がすべて。1つの事業・ブランドを「自分の手で育てる」経験ができます。',
+      title: pick({ ja: 'ミニCEO体験', en: 'Mini-CEO Experience', zh: '迷你 CEO 体验', ko: '미니 CEO 경험' }, lang),
+      description: pick({ ja: 'PLを持ち、意思決定は速く、結果がすべて。1つの事業・ブランドを「自分の手で育てる」経験ができます。', en: 'Own the P&L, decide fast, and let results speak — experience growing a business or brand “with your own hands”.', zh: '执掌损益表，快速决策，结果至上。你将获得「亲手培育」一项事业／品牌的经历。', ko: 'PL을 갖고, 의사결정은 빠르게, 결과가 전부. 하나의 사업·브랜드를 \'내 손으로 키우는\' 경험을 할 수 있습니다.' }, lang),
       icon: Target,
     },
     {
-      title: '市場価値の最大化',
-      description: 'AI × ライブ × データ。今後10年で最も価値が上がる領域のど真ん中で、実戦経験を積めます。',
+      title: pick({ ja: '市場価値の最大化', en: 'Maximize Your Market Value', zh: '市场价值最大化', ko: '시장 가치 극대화' }, lang),
+      description: pick({ ja: 'AI × ライブ × データ。今後10年で最も価値が上がる領域のど真ん中で、実戦経験を積めます。', en: 'AI × live × data. Build real-world experience at the very center of the fastest-appreciating field of the next decade.', zh: 'AI × 直播 × 数据。在未来十年价值上升最快的领域正中央，积累实战经验。', ko: 'AI × 라이브 × 데이터. 향후 10년간 가치가 가장 크게 오르는 영역의 정중앙에서 실전 경험을 쌓을 수 있습니다.' }, lang),
       icon: TrendingUp,
     },
     {
-      title: 'WOW体験をつくる側へ',
-      description: '感情が動く瞬間を設計し、それを成約につなげる。クリエイティブとビジネスの両立を、本気で追求できます。',
+      title: pick({ ja: 'WOW体験をつくる側へ', en: 'Become a Creator of WOW', zh: '成为创造 WOW 体验的人', ko: 'WOW 경험을 만드는 쪽으로' }, lang),
+      description: pick({ ja: '感情が動く瞬間を設計し、それを成約につなげる。クリエイティブとビジネスの両立を、本気で追求できます。', en: 'Design the moments that move people and turn them into conversions. Pursue the balance of creativity and business, for real.', zh: '设计打动人心的瞬间，并将其转化为成交。认真追求创意与商业的平衡。', ko: '감정이 움직이는 순간을 설계하고, 그것을 성약으로 연결. 크리에이티브와 비즈니스의 양립을 진심으로 추구할 수 있습니다.' }, lang),
       icon: Heart,
     },
   ];
 
   const cxoSeats = [
-    { title: 'CEO', subtitle: 'Chief Executive Officer', desc: 'ビジョン提示、資金調達、全体統括' },
-    { title: 'COO', subtitle: 'Chief Operating Officer', desc: '戦略を現場に落とし込み、数字を作る' },
-    { title: 'CFO', subtitle: 'Chief Financial Officer', desc: '財務戦略、資金繰り、IPO準備' },
-    { title: 'CIO/CTO', subtitle: 'Chief Information/Technology Officer', desc: 'Multi-Agent基盤構築、AI活用推進' },
-    { title: 'CHO/CSO', subtitle: 'Chief Human/Strategy Officer', desc: '組織開発、採用、カルチャー醸成' },
-    { title: 'CGO/CBO', subtitle: 'Chief Growth/Brand Officer', desc: 'グロース戦略、ブランド統括' },
-    { title: 'CXO', subtitle: 'Chief Experience Officer', desc: 'Customer Experienceを企業価値に変換', open: true },
+    { title: 'CEO', subtitle: 'Chief Executive Officer', desc: pick({ ja: 'ビジョン提示、資金調達、全体統括', en: 'Vision, fundraising, overall management', zh: '愿景制定、资金筹措、整体统括', ko: '비전 제시, 자금 조달, 전체 통할' }, lang) },
+    { title: 'COO', subtitle: 'Chief Operating Officer', desc: pick({ ja: '戦略を現場に落とし込み、数字を作る', en: 'Translate strategy into operations and numbers', zh: '把战略落地到一线，做出数字', ko: '전략을 현장에 낙하하고, 숫자를 만듦' }, lang) },
+    { title: 'CFO', subtitle: 'Chief Financial Officer', desc: pick({ ja: '財務戦略、資金繰り、IPO準備', en: 'Financial strategy, cash flow, IPO prep', zh: '财务战略、资金周转、IPO 准备', ko: '재무 전략, 자금 조달, IPO 준비' }, lang) },
+    { title: 'CIO/CTO', subtitle: 'Chief Information/Technology Officer', desc: pick({ ja: 'Multi-Agent基盤構築、AI活用推進', en: 'Multi-agent platform, AI adoption', zh: 'Multi-Agent 基座构建、AI 应用推进', ko: 'Multi-Agent 기반 구축, AI 활용 추진' }, lang) },
+    { title: 'CHO/CSO', subtitle: 'Chief Human/Strategy Officer', desc: pick({ ja: '組織開発、採用、カルチャー醸成', en: 'Org development, hiring, culture', zh: '组织发展、招聘、文化建设', ko: '조직 개발, 채용, 컬처 조성' }, lang) },
+    { title: 'CGO/CBO', subtitle: 'Chief Growth/Brand Officer', desc: pick({ ja: 'グロース戦略、ブランド統括', en: 'Growth strategy, brand oversight', zh: '增长战略、品牌统括', ko: '그로스 전략, 브랜드 통할' }, lang) },
+    { title: 'CXO', subtitle: 'Chief Experience Officer', desc: pick({ ja: 'Customer Experienceを企業価値に変換', en: 'Turn customer experience into corporate value', zh: '将客户体验转化为企业价值', ko: 'Customer Experience를 기업 가치로 전환' }, lang), open: true },
   ];
 
   const steps = [
-    { step: '01', title: 'Intent Entry', desc: '意思表明（書類選考）', detail: '「なぜCXOとしてこの挑戦に参加したいのか」に答えてください。' },
-    { step: '02', title: 'Dialogue Session', desc: '対話セッション（一次）', detail: '思考と哲学を共有する対話です。' },
-    { step: '03', title: 'CX Challenge', desc: 'CX設計チャレンジ', detail: '実際の事業テーマで設計力を見せてください。' },
-    { step: '04', title: 'Founder Session', desc: '創業者セッション', detail: '創業者と1対1で話します。' },
-    { step: '05', title: 'Mutual Commitment', desc: '相互コミットメント', detail: '条件・役割・リスク・リターンを出し合います。' },
+    { step: '01', title: 'Intent Entry', desc: pick({ ja: '意思表明（書類選考）', en: 'Intent entry (document screening)', zh: '意向表明（资料筛选）', ko: '의사 표명(서류 선별)' }, lang), detail: pick({ ja: '「なぜCXOとしてこの挑戦に参加したいのか」に答えてください。', en: 'Answer “why do you want to take on this challenge as a CXO?”', zh: '请回答「为什么想以 CXO 身份参与这项挑战」。', ko: '\'왜 CXO로서 이 도전에 참여하고 싶은지\'에 답해 주세요.' }, lang) },
+    { step: '02', title: 'Dialogue Session', desc: pick({ ja: '対話セッション（一次）', en: 'Dialogue session (first round)', zh: '对话环节（第一轮）', ko: '대화 세션(1차)' }, lang), detail: pick({ ja: '思考と哲学を共有する対話です。', en: 'A dialogue to share your thinking and philosophy.', zh: '一场分享思考与哲学的对话。', ko: '사고와 철학을 공유하는 대화입니다.' }, lang) },
+    { step: '03', title: 'CX Challenge', desc: pick({ ja: 'CX設計チャレンジ', en: 'CX design challenge', zh: 'CX 设计挑战', ko: 'CX 설계 챌린지' }, lang), detail: pick({ ja: '実際の事業テーマで設計力を見せてください。', en: 'Show your design skills on a real business theme.', zh: '请用真实的业务课题展示你的设计能力。', ko: '실제 사업 테마로 설계력을 보여 주세요.' }, lang) },
+    { step: '04', title: 'Founder Session', desc: pick({ ja: '創業者セッション', en: 'Founder session', zh: '创始人面谈', ko: '창업자 세션' }, lang), detail: pick({ ja: '創業者と1対1で話します。', en: 'A one-on-one talk with the founder.', zh: '与创始人一对一交流。', ko: '창업자와 1대1로 이야기합니다.' }, lang) },
+    { step: '05', title: 'Mutual Commitment', desc: pick({ ja: '相互コミットメント', en: 'Mutual commitment', zh: '相互承诺', ko: '상호 커밋먼트' }, lang), detail: pick({ ja: '条件・役割・リスク・リターンを出し合います。', en: 'Lay out conditions, roles, risks, and returns together.', zh: '共同摊出条件、角色、风险与回报。', ko: '조건·역할·리스크·리턴을 서로 낼니다.' }, lang) },
   ];
 
   return (
@@ -441,17 +447,17 @@ const Careers = () => {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <p className="text-zinc-500 mb-4">An emotional tech company.</p>
+            <p className="text-zinc-500 mb-4">{pick(c.heroLead, lang)}</p>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink mb-6 leading-tight">
-              予算消化の仕事は、もう終わり。<br />
-              <span className="text-gradient">成約の最短ルート</span>をつくり、<br />
-              10億ブランドを生み出す。
+              {pick(c.title1, lang)}<br />
+              <span className="text-gradient">{pick(c.title2, lang)}</span>{pick(c.title3, lang)}<br />
+              {pick(c.title4, lang)}
             </h1>
             <p className="text-xl text-brand-yellow font-semibold mb-4">
-              Growth via AI
+              {pick(c.growth, lang)}
             </p>
             <p className="text-zinc-600 leading-relaxed mb-8 max-w-2xl mx-auto">
-              MoldBreakingは、ライブコマースの爆発力（点）を、モール・CRM・AIで"線の高収益事業"へ変えるチームです。
+              {pick(c.lead, lang)}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a 
@@ -460,7 +466,7 @@ const Careers = () => {
                 rel="noopener noreferrer"
                 className="btn-glass-primary inline-flex items-center justify-center gap-2"
               >
-                カジュアル面談する
+                {pick(c.casualBtn, lang)}
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>
@@ -483,7 +489,7 @@ const Careers = () => {
             className="text-center mb-16"
           >
             <h2 className="text-3xl font-bold text-ink mb-4">
-              なぜ、今<span className="text-gradient">MoldBreaking</span>なのか
+              {pick(c.whyTitle1, lang)}<span className="text-gradient">MoldBreaking</span>{pick(c.whyTitle2, lang)}
             </h2>
           </motion.div>
 
@@ -495,13 +501,13 @@ const Careers = () => {
             className="max-w-3xl mx-auto text-center"
           >
             <p className="text-zinc-600 text-lg leading-relaxed mb-6">
-              多くの企業が、まだ「ライブコマース＝属人的な職人芸」の段階にいます。
+              {pick(c.whyBody1, lang)}
             </p>
             <p className="text-zinc-600 text-lg leading-relaxed mb-6">
-              私たちはすでに、日本トップクラスの成約実績とデータを持ち、その成功を<span className="text-brand-yellow font-medium">muni LIVE.ai（マルチエージェント）</span>によって誰でも再現できる"成長インフラ"へ変換しようとしています。
+              {pick(c.whyBody2a, lang)}<span className="text-brand-yellow font-medium">muni LIVE.ai（{pick({ ja: 'マルチエージェント', en: 'multi-agent', zh: '多智能体', ko: '멀티 에이전트' }, lang)}）</span>{pick(c.whyBody2b, lang)}
             </p>
             <p className="text-ink text-lg leading-relaxed">
-              これは単なるスタートアップではありません。<span className="text-brand-yellow font-medium">労働集約型モデルから、AIインフラモデルへの転換点</span>です。
+              {pick(c.whyBody3a, lang)}<span className="text-brand-yellow font-medium">{pick(c.whyBody3b, lang)}</span>{pick(c.whyBody3c, lang)}
             </p>
           </motion.div>
         </div>
@@ -518,7 +524,7 @@ const Careers = () => {
             className="text-center mb-16"
           >
             <h2 className="text-3xl font-bold text-ink mb-4">
-              MoldBreakingが<span className="text-gradient">約束する3つのこと</span>
+              {pick(c.promisesTitle, lang)}
             </h2>
           </motion.div>
 
@@ -556,7 +562,7 @@ const Careers = () => {
             <h2 className="text-3xl font-bold text-ink mb-4">
               Our <span className="text-gradient">Values</span>
             </h2>
-            <p className="text-zinc-600">Valuesが示す働き方</p>
+            <p className="text-zinc-600">{pick(c.valuesLead, lang)}</p>
           </motion.div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -593,13 +599,13 @@ const Careers = () => {
               viewport={{ once: true }}
               className="inline-block px-3 py-1 rounded-full bg-brand-yellow/10 text-brand-yellow text-sm mb-6"
             >
-              Open Positions
+              {pick(c.positionsTag, lang)}
             </motion.span>
             <h2 className="text-3xl font-bold text-ink mb-4">
-              募集<span className="text-gradient">ポジション</span>
+              {pick(c.positionsTitle, lang)}<span className="text-gradient">{pick(c.positionsTitle2, lang)}</span>
             </h2>
             <p className="text-zinc-600">
-              各ポジションをクリックして詳細をご確認ください
+              {pick(c.positionsHint, lang)}
             </p>
           </motion.div>
 
@@ -650,9 +656,9 @@ const Careers = () => {
             className="text-center mb-16"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-ink mb-4">
-              スーパーエリート<span className="text-gradient">CXO募集</span>
+              {pick(c.cxoTitle, lang)}
             </h2>
-            <p className="text-xl text-zinc-700 mb-2">― 7人で、世界を獲りに行く ―</p>
+            <p className="text-xl text-zinc-700 mb-2">{pick(c.cxoSub, lang)}</p>
           </motion.div>
 
           <motion.div
@@ -663,16 +669,16 @@ const Careers = () => {
             className="max-w-3xl mx-auto text-center mb-16"
           >
             <p className="text-zinc-600 text-lg leading-relaxed mb-6">
-              私たちは、<span className="text-ink font-medium">たった7人のCXOで経営中枢を構成し、アメリカNASDAQ上場を目指します。</span>
+              {pick(c.cxoBody1a, lang)}<span className="text-ink font-medium">{pick(c.cxoBody1b, lang)}</span>{pick(c.cxoBody1c, lang)}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center text-zinc-700">
               <div className="px-6 py-3 rounded-xl card-glass">
-                <span className="text-brand-yellow font-bold">2030年</span>
-                <span className="ml-2">ユニコーン企業</span>
+                <span className="text-brand-yellow font-bold">2030</span>
+                <span className="ml-2">{pick({ ja: 'ユニコーン企業', en: 'Unicorn company', zh: '独角兽企业', ko: '유니콘 기업' }, lang)}</span>
               </div>
               <div className="px-6 py-3 rounded-xl card-glass">
-                <span className="text-brand-gold font-bold">2035年</span>
-                <span className="ml-2">デカコーン企業</span>
+                <span className="text-brand-gold font-bold">2035</span>
+                <span className="ml-2">{pick({ ja: 'デカコーン企業', en: 'Decacorn company', zh: '十角兽企业', ko: '데카콘 기업' }, lang)}</span>
               </div>
             </div>
           </motion.div>
@@ -696,7 +702,7 @@ const Careers = () => {
                   <span className="text-ink font-bold">{seat.title}</span>
                   {seat.open && (
                     <span className="px-2 py-0.5 rounded-full bg-brand-yellow text-ink text-xs font-semibold">
-                      募集中
+                      {pick(c.openBadge, lang)}
                     </span>
                   )}
                 </div>
@@ -717,7 +723,7 @@ const Careers = () => {
             <h3 className="text-2xl font-bold text-ink mb-2">
               CXO Selection Flow
             </h3>
-            <p className="text-zinc-600">― 選考ではなく、相互指名のプロセス ―</p>
+            <p className="text-zinc-600">{pick(c.flowLead, lang)}</p>
           </motion.div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
