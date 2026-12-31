@@ -9,6 +9,81 @@ const News = () => {
   const n = pages.news;
   const newsList = [
     {
+      date: '2026.12.31',
+      tag: pick({ ja: 'メディア掲載', en: 'Media Feature', zh: '媒体报道', ko: '미디어 보도' }, lang),
+      title: pick({
+        ja: '海外メディア「The Raven Reports」にUQIYOのカバーストーリーが掲載',
+        en: 'UQIYO Cover Story Featured in The Raven Reports',
+        zh: '海外媒体「The Raven Reports」刊登 UQIYO 封面故事',
+        ko: '해외 미디어 \'The Raven Reports\'에 UQIYO 커버 스토리 게재',
+      }, lang),
+      subtitle: pick({ ja: 'The Time Travel Issue ／ タイムトラベル特集の表紙を飾る', en: 'The Time Travel Issue ／ Cover star of the time travel issue', zh: 'The Time Travel Issue ／ 时间旅行特刊封面主角', ko: 'The Time Travel Issue ／ 시간 여행 특집 표지를 장식' }, lang),
+      summary: pick({
+        ja: '海外メディア「The Raven Reports」のタイムトラベル特集に、暮らしのAIパートナー「UQIYO」のカバーストーリーが掲載されました。江戸の茶屋から渋谷へ——300年の時を超えて現代にやってきた看板娘・UQIYOの物語が、9枚のポートレートとともに紹介されます。',
+        en: 'The Raven Reports featured a cover story on UQIYO, our AI partner for everyday life, in its Time Travel Issue. The story of UQIYO — a teahouse muse who crossed 300 years from Edo to modern Shibuya — is told through nine portraits.',
+        zh: '海外媒体「The Raven Reports」时间旅行特刊刊登了生活 AI 伙伴「UQIYO」的封面故事。从江户茶屋到涩谷——跨越 300 年来到现代的看板娘 UQIYO 的故事，通过 9 幅肖像画呈现。',
+        ko: '해외 미디어 \'The Raven Reports\'의 시간 여행 특집에, 일상의 AI 파트너 \'UQIYO\'의 커버 스토리가 게재되었습니다. 에도의 찻집에서 시부야까지——300년의 세월을 넘어 현대에 온 간판 딸 UQIYO의 이야기가 9장의 초상화와 함께 소개됩니다.',
+      }, lang),
+      points: [
+        pick({ ja: '「The Time Travel Issue」の表紙スターとしてUQIYOが登場', en: 'UQIYO appears as the cover star of “The Time Travel Issue”', zh: 'UQIYO 作为「The Time Travel Issue」封面主角登场', ko: '\'The Time Travel Issue\'의 표지 스타로 UQIYO 등장' }, lang),
+        pick({ ja: '江戸の茶屋の看板娘が渋谷にやってきた物語', en: 'The tale of a teahouse muse arriving in Shibuya', zh: '江户茶屋看板娘来到涩谷的故事', ko: '에도 찻집의 간판 딸이 시부야에 온 이야기' }, lang),
+        pick({ ja: 'イラスト：Catalina Tapia／文：Lucas Raven', en: 'Illustrations: Catalina Tapia ／ Words: Lucas Raven', zh: '插画：Catalina Tapia／撰文：Lucas Raven', ko: '일러스트: Catalina Tapia ／ 글: Lucas Raven' }, lang),
+      ],
+      image: '/imgs/raven/uqiyo_cover.jpg',
+      href: 'https://theravenreports.com/uqiyo/',
+      external: true,
+    },
+    {
+      date: '2026.12.31',
+      tag: pick({ ja: 'メディア掲載', en: 'Media Feature', zh: '媒体报道', ko: '미디어 보도' }, lang),
+      title: pick({
+        ja: '「The Raven Reports」にUQIYOのライフスタイル構想が掲載',
+        en: 'UQIYO Lifestyle Vision Featured in The Raven Reports',
+        zh: '「The Raven Reports」刊登 UQIYO 的生活方式构想',
+        ko: '\'The Raven Reports\'에 UQIYO의 라이프스타일 구상 게재',
+      }, lang),
+      subtitle: pick({ ja: '「UQIYO: How Do You Feel Today?」／ muniCARE・Q STEPなどを紹介', en: '“UQIYO: How Do You Feel Today?” ／ Featuring muniCARE and Q STEP', zh: '「UQIYO: How Do You Feel Today?」／ 介绍 muniCARE・Q STEP', ko: '\'UQIYO: How Do You Feel Today?\' ／ muniCARE·Q STEP 소개' }, lang),
+      summary: pick({
+        ja: '海外メディア「The Raven Reports」に、UQIYOの日常ケアの構想を紹介する記事が掲載されました。健康記録アプリ「muniCARE」、2027年6月発売予定の超薄型体組成計「Q STEP（仮称）」、NEKARAとの共同開発寝具、発酵トマトゼリーなど、暮らしのAIパートナーとしての商品・サービス展開が紹介されます。',
+        en: 'The Raven Reports published a feature on UQIYO’s vision for everyday care — including the muniCARE wellness app, Q STEP (working name), an ultra-thin smart scale due June 2027, bedding co-created with NEKARA, and fermented tomato jelly.',
+        zh: '海外媒体「The Raven Reports」刊登了介绍 UQIYO 日常照护构想的文章。健康记录应用「muniCARE」、预计 2027 年 6 月发售的超薄体脂秤「Q STEP（暂定名）」、与 NEKARA 共同开发的寝具、发酵番茄果冻等，展现了生活 AI 伙伴的商品与服务布局。',
+        ko: '해외 미디어 \'The Raven Reports\'에 UQIYO의 일상 케어 구상을 소개하는 기사가 게재되었습니다. 건강 기록 앱 \'muniCARE\', 2027년 6월 출시 예정인 초박형 체성분계 \'Q STEP(가칭)\', NEKARA와 공동 개발한 침구, 발효 토마토 젤리 등, 일상의 AI 파트너로서의 상품·서비스 전개가 소개됩니다.',
+      }, lang),
+      points: [
+        pick({ ja: '健康記録アプリ「muniCARE」を紹介', en: 'Introducing the muniCARE wellness app', zh: '介绍健康记录应用「muniCARE」', ko: '건강 기록 앱 \'muniCARE\' 소개' }, lang),
+        pick({ ja: '2027年6月発売予定の超薄型体組成計「Q STEP（仮称）」を初公開', en: 'First look at Q STEP, an ultra-thin smart scale due June 2027', zh: '首次公开预计 2027 年 6 月发售的超薄体脂秤「Q STEP（暂定名）」', ko: '2027년 6월 출시 예정인 초박형 체성분계 \'Q STEP(가칭)\' 최초 공개' }, lang),
+        pick({ ja: '2030年に100万世帯へ、2027年にはドバイ展開も', en: 'Targeting 1M households by 2030, with Dubai expansion in 2027', zh: '2030 年目标 100 万户家庭，2027 年拓展迪拜', ko: '2030년 100만 가구 목표, 2027년에는 두바이 진출도' }, lang),
+      ],
+      image: '/imgs/raven/uqiyo_shopping.jpg',
+      href: 'https://theravenreports.com/uqiyo-shopping/',
+      external: true,
+    },
+    {
+      date: '2026.12.31',
+      tag: pick({ ja: 'メディア掲載', en: 'Media Feature', zh: '媒体报道', ko: '미디어 보도' }, lang),
+      title: pick({
+        ja: '「The Raven Reports」にUQIYOのライブコマースでの活動が掲載',
+        en: 'UQIYO’s Live Commerce Journey Featured in The Raven Reports',
+        zh: '「The Raven Reports」刊登 UQIYO 的直播电商动态',
+        ko: '\'The Raven Reports\'에 UQIYO의 라이브커머스 활동 게재',
+      }, lang),
+      subtitle: pick({ ja: '「UQIYO, Japan’s 300-Year-Old It Girl.」／ 渋谷キャストでのイベントレポート', en: '“UQIYO, Japan’s 300-Year-Old It Girl.” ／ Report from the Shibuya Cast event', zh: '「UQIYO, Japan’s 300-Year-Old It Girl.」／ 涩谷 Cast 活动报道', ko: '\'UQIYO, Japan’s 300-Year-Old It Girl.\' ／ 시부야 캐스트 이벤트 리포트' }, lang),
+      summary: pick({
+        ja: '海外メディア「The Raven Reports」に、UQIYOのライブコマースでの活動を紹介する記事が掲載されました。トップライブコマーサー・上司のあさみのもとで修行するUQIYO、2026年12月8日に渋谷キャストで開催された「BRAND LIVE COMMERCE NEXT」の舞台裏、2027年から47都道府県を巡る移動型スタジオ「LIVEWALL」、ドバイの「UQIYO SPACE」構想まで、幅広く紹介されます。',
+        en: 'The Raven Reports published a feature on UQIYO’s work in live commerce — training under top streamer Joshino Asami, the BRAND LIVE COMMERCE NEXT event at Shibuya Cast (Dec 8, 2026), LIVEWALL’s 47-prefecture tour from 2027, and the UQIYO SPACE hotel concept in Dubai.',
+        zh: '海外媒体「The Raven Reports」刊登了介绍 UQIYO 直播电商活动的文章。在顶级主播上司のあさみ门下修行的 UQIYO、2026 年 12 月 8 日在涩谷 Cast 举办的「BRAND LIVE COMMERCE NEXT」幕后、2027 年起巡访 47 都道府县的移动直播工作室「LIVEWALL」、以及迪拜的「UQIYO SPACE」酒店构想等，均有广泛介绍。',
+        ko: '해외 미디어 \'The Raven Reports\'에 UQIYO의 라이브커머스 활동을 소개하는 기사가 게재되었습니다. 톱 라이브커머스 진행자 조시노 아사미 밑에서 수행하는 UQIYO, 2026년 12월 8일 시부야 캐스트에서 개최된 \'BRAND LIVE COMMERCE NEXT\'의 물리, 2027년부터 47개 도도부현을 도는 이동형 스튜디오 \'LIVEWALL\', 두바이의 \'UQIYO SPACE\' 구상까지 폭넓게 소개됩니다.',
+      }, lang),
+      points: [
+        pick({ ja: '上司のあさみのもとでライブコマースを修行中', en: 'Training in live commerce under Joshino Asami', zh: '正在上司のあさみ门下修行直播电商', ko: '조시노 아사미 밑에서 라이브커머스 수행 중' }, lang),
+        pick({ ja: '渋谷キャストでの「BRAND LIVE COMMERCE NEXT」イベントをレポート', en: 'Reports on BRAND LIVE COMMERCE NEXT at Shibuya Cast', zh: '报道在涩谷 Cast 举办的「BRAND LIVE COMMERCE NEXT」活动', ko: '시부야 캐스트의 \'BRAND LIVE COMMERCE NEXT\' 이벤트 리포트' }, lang),
+        pick({ ja: '2027年から47都道府県を巡るLIVEWALL、ドバイ展開も', en: 'LIVEWALL’s 47-prefecture tour from 2027, plus Dubai expansion', zh: '2027 年起巡访 47 都道府县的 LIVEWALL，并拓展迪拜', ko: '2027년부터 47개 도도부현을 도는 LIVEWALL, 두바이 진출도' }, lang),
+      ],
+      image: '/imgs/raven/uqiyo_itgirl.jpg',
+      href: 'https://theravenreports.com/uqiyo-part-two/',
+      external: true,
+    },
+    {
       date: '2026.12.27',
       tag: pick({ ja: 'イベント協賛', en: 'Sponsorship', zh: '活动赞助', ko: '이벤트 협찬' }, lang),
       title: pick({
