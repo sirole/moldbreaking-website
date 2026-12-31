@@ -170,7 +170,7 @@ const Footer = () => {
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-black/5 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-zinc-600 text-sm">
-            COPYRIGHT (©) 2014-2026 MoldBreaking ALL RIGHTS RESERVED.
+            COPYRIGHT (©) 2014-2027 MoldBreaking ALL RIGHTS RESERVED.
           </p>
           <p className="text-zinc-500 text-xs">{pick(footer.copyright, lang)}</p>
           <motion.p 

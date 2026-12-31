@@ -18,5 +18,5 @@ export const footer = {
   privacy: { ja: 'プライバシーポリシー', en: 'Privacy Policy', zh: '隐私政策', ko: '개인정보 처리방침' },
   terms: { ja: '利用規約', en: 'Terms of Service', zh: '使用条款', ko: '이용약관' },
   cookie: { ja: 'クッキーポリシー', en: 'Cookie Policy', zh: 'Cookie 政策', ko: '쿠키 정책' },
-  copyright: { ja: '© 2026 株式会社MoldBreaking', en: '© 2026 MoldBreaking Inc.', zh: '© 2026 MoldBreaking 株式会社', ko: '© 2026 MoldBreaking 주식회사' },
+  copyright: { ja: '© 2027 株式会社MoldBreaking', en: '© 2027 MoldBreaking Inc.', zh: '© 2027 MoldBreaking 株式会社', ko: '© 2027 MoldBreaking 주식회사' },
 };
